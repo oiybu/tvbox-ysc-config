@@ -1275,8 +1275,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4"
     },
     {
       "key": "csp_SeedHub",
@@ -1456,18 +1456,20 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "热播影视",
-      "name": "热播 • APP",
+      "key": "泡沫",
+      "name": "泡沫 • 4K",
       "type": 3,
-      "api": "csp_AppRJ",
+      "api": "csp_Pomo",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
       "ext": {
-        "url": "http://v.rbotv.cn"
+        "site": [
+          "https://pomo.mom"
+        ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc"
+      "timeout": 60,
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4"
     },
     {
       "key": "七新",
@@ -1650,21 +1652,18 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "蓝鹰",
-      "name": "蓝鹰 • APP",
+      "key": "热播影视",
+      "name": "热播 • APP",
       "type": 3,
-      "api": "csp_AppQi",
+      "api": "csp_AppRJ",
       "searchable": 1,
-      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
       "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
+        "url": "http://v.rbotv.cn"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4"
     },
     {
       "key": "奈飞中文",
@@ -1854,13 +1853,21 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "骚火影视",
-      "name": "骚火 • 影视",
+      "key": "蓝鹰",
+      "name": "蓝鹰 • APP",
       "type": 3,
-      "api": "csp_SaoHuo",
-      "ext": "https://shdy5.us",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc"
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "http://103.217.190.91:5566",
+        "dataKey": "hagYExMdMkeWfemK",
+        "dataIv": "hagYExMdMkeWfemK",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
+      },
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4"
     },
     {
       "key": "玩我哥哥",
@@ -2063,8 +2070,8 @@
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4"
     },
     {
       "key": "玩偶哥哥",
@@ -2274,8 +2281,8 @@
         "platform_version": "TP1A.220624.014",
         "user_agent": "Dart/3.11 (dart:io)"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4"
     },
     {
       "key": "玩偶运输车",
@@ -2471,8 +2478,8 @@
           "https://www.zxfmj.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4"
     },
     {
       "key": "一起看 ",
