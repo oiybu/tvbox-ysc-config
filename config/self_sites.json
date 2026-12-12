@@ -1,0 +1,14 @@
+[
+  {
+    "key": "cz4k",
+    "name": "厂长资源",
+    "adapter": "cz4k",
+    "home": "https://www.4kcz.com",
+    "mirrors": ["https://www.cz4k.com", "https://cz01.vip", "https://www.czzy66.com"],
+    "probe": {
+      "search": "{base}/nimasile?q={kw}",
+      "keyword": "峡谷",
+      "expect": "峡谷"
+    }
+  }
+]

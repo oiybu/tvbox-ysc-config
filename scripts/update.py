@@ -559,6 +559,132 @@ def _video_relevance(site: dict) -> int:
     return score
 
 
+# --------------------------------------------------------------------------- #
+# 自建源：自己发站、自己写规则的那批（config/self_sites.json）
+#
+# 跟采集订阅不掺在一起：这里每个站都要跟着「域名换」走，所以每轮都探活一次，
+# 请求 home 让 requests 自己跟 301/302 到最终域名，再打一遍搜索接口确认没被
+# WAF 拦。探到的最终域名写进精选，App 侧按 adapter 字段建源。
+# --------------------------------------------------------------------------- #
+SELF_SITES_FILE = os.path.join(ROOT, "config", "self_sites.json")
+SELF_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+WAF_MARKS = ("safeline", "雷池", "challenge.js", "Just a moment", "cf-browser-verification")
+
+
+def _self_abs(url: str) -> str:
+    u = (url or "").strip()
+    if not u:
+        return ""
+    if u.startswith("//"):
+        return "https:" + u
+    if not re.match(r"^https?://", u, re.I):
+        return "https://" + u
+    return u
+
+
+def _self_probe(home: str, probe: dict):
+    """探一个候选地址。返回 (最终域名, 说明)。可用时最终域名非空。"""
+    headers = {"User-Agent": SELF_UA}
+    try:
+        r = requests.get(home, headers=headers, timeout=25, verify=False, allow_redirects=True)
+    except Exception as e:
+        return "", f"请求失败 {type(e).__name__}"
+    final = (r.url or home).rstrip("/")
+    if r.status_code >= 400:
+        return "", f"HTTP {r.status_code}"
+    body = r.text or ""
+    if len(body) < 2000:
+        return "", f"内容过短 {len(body)}"
+    for mark in WAF_MARKS:
+        if mark.lower() in body.lower():
+            return "", f"命中 WAF 拦截页（{mark}）"
+
+    tpl = (probe.get("search") or "").strip()
+    if tpl:
+        kw = probe.get("keyword") or "流浪地球"
+        try:
+            target = tpl.replace("{base}", final).replace("{kw}", urllib.parse.quote(kw))
+        except Exception:
+            return "", "搜索模板写法有问题"
+        try:
+            sr = requests.get(target, headers=headers, timeout=25, verify=False)
+        except Exception as e:
+            return "", f"搜索请求失败 {type(e).__name__}"
+        if sr.status_code >= 400:
+            return "", f"搜索接口 HTTP {sr.status_code}"
+        expect = probe.get("expect") or ""
+        if expect and expect not in (sr.text or ""):
+            return "", f"搜索没命中「{expect}」"
+    return final, "ok"
+
+
+def probe_self_sites() -> list:
+    """把 config/self_sites.json 里的站逐个探活，产出可并入精选的站点条目。"""
+    if not os.path.exists(SELF_SITES_FILE):
+        return []
+    try:
+        with open(SELF_SITES_FILE, encoding="utf-8") as f:
+            items = json.load(f)
+    except Exception as e:
+        print(f"[SELF] 清单读不出来：{e}")
+        return []
+    if isinstance(items, dict):
+        items = items.get("sites") or []
+    if not isinstance(items, list):
+        return []
+
+    out = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        key = str(item.get("key") or "").strip()
+        if not key:
+            continue
+        probe = item.get("probe") or {}
+        cands = [_self_abs(item.get("home"))]
+        for m in item.get("mirrors") or []:
+            cands.append(_self_abs(m))
+        cands = [c for c in cands if c]
+
+        hit = None
+        seen = set()
+        for home in cands:
+            if home in seen:
+                continue
+            seen.add(home)
+            final, note = _self_probe(home, probe)
+            if final:
+                hit = (home, final)
+                break
+            print(f"[SELF] {key}  {home} 不可用：{note}")
+        if not hit:
+            print(f"[SELF] {key}  全部候选都不可用，本轮跳过")
+            continue
+
+        home_used, final = hit
+        site = {
+            "key": key,
+            "name": item.get("name") or key,
+            "type": 0,                      # 0 = 自定义，App 按 adapter 建
+            "api": final,
+            "adapter": item.get("adapter") or key,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": item.get("ext") or {},
+            "selfBuilt": True,
+        }
+        if home_used.rstrip("/") != final.rstrip("/"):
+            site["fromHome"] = home_used          # 记一笔：这个域名是跟跳转跟出来的
+        out.append(site)
+        print(f"[SELF] {key}  可用 → {final}"
+              + (f"（由 {home_used} 跳转）" if site.get("fromHome") else ""))
+    return out
+
+
 def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
     """
     从全量合并结果里挑出适配阅映的精选单仓：
@@ -869,6 +995,15 @@ def main() -> int:
     if merged is not None:
         # 先构建阅映精选（依赖 merged 里的 _src 来源标记）。
         selection, sel_stats = build_yueying_selection(merged)
+
+        # 自建源（自己发站、自己写规则的）：每轮探活域名，跟跳转后并入精选。
+        self_sites = probe_self_sites()
+        if self_sites:
+            known = {str(s.get("key") or "") for s in selection.get("sites", [])}
+            added = [s for s in self_sites if s["key"] not in known]
+            if added:
+                selection.setdefault("sites", []).extend(added)
+            print(f"自建源：探活 {len(self_sites)} 条，新增 {len(added)} 条")
 
         yueying_path = os.path.join(OUTPUT_DIR, "yueying.json")
         with open(yueying_path, "w", encoding="utf-8") as f:
