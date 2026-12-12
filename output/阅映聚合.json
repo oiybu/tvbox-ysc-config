@@ -10979,6 +10979,18 @@
       "jar": "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
       "ext": "https://raw.liucn.cc/box/libs/hccx/短视频聚合.json",
       "spider": "https://raw.liucn.cc/box/libs/jar/HCCX.jar"
+    },
+    {
+      "key": "cz4k",
+      "name": "厂长资源",
+      "type": 0,
+      "api": "https://www.4kcz.com",
+      "adapter": "cz4k",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {},
+      "selfBuilt": true
     }
   ],
   "lives": [
