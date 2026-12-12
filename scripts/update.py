@@ -1020,14 +1020,16 @@ def main() -> int:
         # 先构建阅映精选（依赖 merged 里的 _src 来源标记）。
         selection, sel_stats = build_yueying_selection(merged)
 
-        # 自建源（自己发站、自己写规则的）：每轮探活域名，跟跳转后并入精选。
-        self_sites = probe_self_sites()
-        if self_sites:
-            known = {str(s.get("key") or "") for s in selection.get("sites", [])}
-            added = [s for s in self_sites if s["key"] not in known]
-            if added:
-                selection.setdefault("sites", []).extend(added)
-            print(f"自建源：探活 {len(self_sites)} 条，新增 {len(added)} 条")
+        # 自建源已经从聚合里拆出去，独立维护在 M:\YueYingSources（本地，不上仓库）。
+        # 真要让订阅带上，跑之前设 SELF_SITES=1。
+        if os.environ.get("SELF_SITES", "0") == "1":
+            self_sites = probe_self_sites()
+            if self_sites:
+                known = {str(s.get("key") or "") for s in selection.get("sites", [])}
+                added = [s for s in self_sites if s["key"] not in known]
+                if added:
+                    selection.setdefault("sites", []).extend(added)
+                print(f"自建源：探活 {len(self_sites)} 条，新增 {len(added)} 条")
 
         yueying_path = os.path.join(OUTPUT_DIR, "yueying.json")
         with open(yueying_path, "w", encoding="utf-8") as f:
