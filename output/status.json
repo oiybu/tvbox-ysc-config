@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 13:52:32",
+  "updated_at": "2026-12-12 13:55:37",
   "repo": "oiybu/tvbox-ysc-config",
   "sources": [
     {
@@ -14,13 +14,13 @@
       "name": "饭太硬",
       "ok": false,
       "used_url": null,
-      "error": "HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80): Max retries exceeded with url: /tv (Caused by NameResolutionError(\"HTTPConnection(host='www.xn--sss604efuw.xyz', port=80): Failed to resolve 'www.xn--sss604efuw.xyz' ([Errno 11001] getaddrinfo failed)\"))"
+      "error": "HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80): Max retries exceeded with url: /tv (Caused by NameResolutionError(\"HTTPConnection(host='www.xn--sss604efuw.xyz', port=80): Failed to resolve 'www.xn--sss604efuw.xyz' ([Errno -2] Name or service not known)\"))"
     },
     {
       "id": "wangerxiao",
       "name": "王二小",
       "ok": true,
-      "used_url": "https://9280.kstore.vip/newwex.json",
+      "used_url": "https://d.kstore.dev/download/9280/wex.json",
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "name": "讴歌",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Max retries exceeded with url: /m/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--dkw0c.v.nxog.top'. (_ssl.c:1032)\")))",
+      "error": "HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Max retries exceeded with url: /m/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--dkw0c.v.nxog.top'. (_ssl.c:1018)\")))",
       "cached": true
     },
     {

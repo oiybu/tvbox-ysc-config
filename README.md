@@ -14,14 +14,14 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-12 13:52:32（北京时间） · 成功 **20/21** 个源
+> 🔄 最近更新：2026-12-12 13:55:37（北京时间） · 成功 **20/21** 个源
 > 📦 聚合站点 **1179** 个（原始 1592，去重 395，csp_ 蜘蛛 1291，采集站 280，剔除本机代理 10、空壳 8）
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
 | 肥猫 | ✅ 成功 | `https://6296.kstore.vip/facat.json` |
 | 饭太硬 | ❌ 失败 | HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80... |
-| 王二小 | ✅ 成功 | `https://9280.kstore.vip/newwex.json` |
+| 王二小 | ✅ 成功 | `https://d.kstore.dev/download/9280/wex.json` |
 | 老刘备 | ✅ 成功 | `https://raw.liucn.cc/box/m.json` |
 | 小马 | ✅ 成功 | `https://szyyds.cn/tv/x.json` |
 | 讴歌 | 📦 缓存 | 上次成功配置（本次未抓到，沿用缓存） |
