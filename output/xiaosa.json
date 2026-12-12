@@ -1328,7 +1328,7 @@
       "key": "世界听书",
       "name": "世界 • 听书",
       "type": 3,
-      "api": "./py/世界听书.py",
+      "api": "https://qist.wyfc.qzz.io/xiaosa/py/世界听书.py",
       "style": {
         "type": "list"
       }

@@ -284,6 +284,14 @@ def normalize_subscription(data: dict, source_url: str) -> dict:
         if isinstance(ext, str) and ext.strip():
             site["ext"] = absolutize(ext.strip(), source_url)
 
+        # JS 源的 api 常写成 ./libs/js/drpy2.min.js 这种相对路径，
+        # 不补全的话下游拿不到它是哪个站点的引擎。
+        api = site.get("api")
+        if isinstance(api, str):
+            bare = api.strip()
+            if bare.startswith("./") or bare.startswith("../") or bare.startswith("/"):
+                site["api"] = absolutize(bare, source_url)
+
     return out
 
 
@@ -374,7 +382,12 @@ def merge_configs(fetched):
                     stats["type4_sites"] += 1
                 elif api:
                     stats["maccms_sites"] += 1
-                dedup_key = "api|" + normalize_api(api)
+                # 几十个 JS 源共用同一个 drpy2 引擎地址，真区别在 ext 的规则文件上：
+                # 只按 api 去重会把它们并成一条，等于把整批 JS 源丢掉。
+                if _site_js(site):
+                    dedup_key = f"js|{normalize_api(api)}|{ext_fingerprint(ext)}"
+                else:
+                    dedup_key = "api|" + normalize_api(api)
 
             if dedup_key in best:
                 stats["dup_sites"] += 1
@@ -445,7 +458,7 @@ NON_VIDEO_CSP_PREFIXES = (
 NON_VIDEO_NAME_WORDS = (
     "音乐", "听书", "有声", "电台", "ktv", "直播", "网盘", "云盘", "配置中心",
     "配置┃", "推送", "本地视频", "本地存储", "本地文件", "教学", "教程", "急救",
-    "预告", "壁纸", "豆瓣", "关于", "测试", "广告", "跳舞", "养生", "播客",
+    "预告", "壁纸", "豆瓣", "关于", "测试", "广告", "跳舞", "养生", "播客", "儿童", "p2p",
 )
 
 # 影视相关度打分词：用于同一订阅内部排序，把真正的点播站排到轮转名额前面。
@@ -487,14 +500,30 @@ def _has_loopback(site: dict) -> bool:
     return bool(_LOOPBACK_RE.search(blob))
 
 
+def _site_js(site: dict) -> bool:
+    """TVBox 的 JS 源：api 或 ext 里有 .js 地址（阅映走 Node + drpy2 引擎）。"""
+    api = str(site.get("api") or "").strip().lower()
+    if ".js" in api:
+        return True
+    ext = site.get("ext")
+    return isinstance(ext, str) and ".js" in ext.lower()
+
+
 def _site_unsupported(site: dict) -> str:
     """阅映解析器根本不会入库的形态，精选版直接排除，避免白占名额。"""
     api = str(site.get("api") or "").strip()
     low = api.lower()
     if str(site.get("type") or "").strip() == "4":
         return "type4"
-    if low.startswith("node:") or ".js" in low or ".py" in low:
+    if low.startswith("node:") or ".py" in low:
         return "script"
+    if ".js" in low or _site_js(site):
+        # JS 源要能下载：api 与 ext 至少一个是绝对地址
+        ext = site.get("ext")
+        ext_text = ext.strip().lower() if isinstance(ext, str) else ""
+        if not (low.startswith("http") or ext_text.startswith("http")):
+            return "nojs"
+        return ""
     if _has_loopback(site):
         return "local"
     if low.startswith("csp_"):
@@ -540,9 +569,9 @@ def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
     - 总数控制在 cap 以内，阅映一次导入不被截断。
     返回 (精选 dict, 统计 dict)。
     """
-    maccms, web, csp_video = [], [], []
+    maccms, web, csp_video, js_sites = [], [], [], []
     excluded = {
-        "script": 0, "type4": 0, "other": 0, "nojar": 0,
+        "script": 0, "nojs": 0, "type4": 0, "other": 0, "nojar": 0,
         "nonvideo": 0, "local": 0, "dup_api": 0, "dup_csp": 0,
     }
 
@@ -557,6 +586,11 @@ def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
                 excluded["nonvideo"] += 1
                 continue
             csp_video.append(s)
+        elif _site_js(s):
+            if _is_non_video_csp(s):
+                excluded["nonvideo"] += 1
+                continue
+            js_sites.append(s)
         elif "/api.php" in api:
             maccms.append(s)
         else:
@@ -568,7 +602,8 @@ def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
     # 这里把「url 是解析壳、api 才是采集接口」的条目归一：删掉 url，让阅映走 api。
     chosen = []
     seen_api = set()
-    for s in list(maccms) + list(web):
+    # JS 源排最前：实测规则可下载率远高于 jar（73/113 vs 2/60），优先保它们。
+    for s in list(js_sites) + list(maccms) + list(web):
         api_raw = str(s.get("api") or "").strip()
         url_raw = str(s.get("url") or "").strip()
         # url 指向解析/跳转壳（路径含 jkk.php / jiexi / ?url= 等），而 api 是真实采集接口
@@ -576,6 +611,16 @@ def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
             s = dict(s)
             s.pop("url", None)
         api = normalize_api(api_raw)
+        # 一堆 JS 源共用同一个 drpy2 引擎地址，真区别在 ext 的规则文件上，
+        # 只按 api 去重会把它们全并成一条。
+        if _site_js(s):
+            ext = s.get("ext")
+            ext_text = (
+                ext
+                if isinstance(ext, str)
+                else json.dumps(ext, ensure_ascii=False, sort_keys=True)
+            )
+            api = f"{api}|{ext_text}"
         if api and api in seen_api:
             excluded["dup_api"] = excluded.get("dup_api", 0) + 1
             continue
