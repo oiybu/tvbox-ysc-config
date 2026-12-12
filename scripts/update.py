@@ -400,9 +400,9 @@ def merge_configs(fetched):
 
 
 # --------------------------------------------------------------------------- #
-# 阅映精选版：适配阅映单订阅 400 条导入上限，只留影视点播源并按订阅轮转
+# 阅映精选版：只留影视点播源并按订阅轮转（阅映导入上限已放到 3000）
 # --------------------------------------------------------------------------- #
-YUEYING_CAP = 380  # 留 20 条余量给解析去重/跳过，保证一次导入不被截断
+YUEYING_CAP = 3000  # 与阅映 VideoSourceImport.maxEntries 对齐，留下全部可用影视源
 
 # 明确不是「影视点播」的 csp 类名前缀（网盘/音乐/听书/直播/配置/豆瓣等）。
 # 这些类即使在某个订阅里被挂了影视名字，也不是阅映 video 模块能播的东西。
@@ -488,7 +488,7 @@ def _has_loopback(site: dict) -> bool:
 
 
 def _site_unsupported(site: dict) -> str:
-    """阅映解析器根本不会入库的形态，精选版直接排除，避免浪费 400 名额。"""
+    """阅映解析器根本不会入库的形态，精选版直接排除，避免白占名额。"""
     api = str(site.get("api") or "").strip()
     low = api.lower()
     if str(site.get("type") or "").strip() == "4":
@@ -536,7 +536,7 @@ def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
     - 排除阅映不支持的形态（js/py/type4/无 jar）与非影视点播类（网盘/音乐/直播等）；
     - maccms 采集站（原生适配器最稳）与网页站优先全收；
     - csp_ 影视源按「订阅来源」round-robin 轮转，保证 12 个订阅都有代表，
-      不会被排在前面的几个订阅霸满 400 上限；
+      不会被排在前面的几个订阅霸满名额；
     - 总数控制在 cap 以内，阅映一次导入不被截断。
     返回 (精选 dict, 统计 dict)。
     """
@@ -640,7 +640,7 @@ def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
     selection["warningText"] = (
         f"阅映精选版：从 {len(merged.get('sites') or [])} 个聚合站点中"
         f"筛出 {len(chosen)} 个影视点播源（采集站 {len(maccms)}、网页站 {len(web)}、"
-        f"jar 影视源 {len(chosen) - len(maccms) - len(web)}），按订阅轮转，适配阅映 400 条上限"
+        f"jar 影视源 {len(chosen) - len(maccms) - len(web)}），按订阅轮转，全集导入阅映"
     )
     sel_stats = {
         "selected": len(chosen),
@@ -854,7 +854,7 @@ def main() -> int:
 
         # 多仓订阅里把精选版放在最前，支持多仓的客户端可直接切到它。
         subscriptions.insert(
-            0, {"name": "阅映精选聚合（≤400，推荐阅映）", "url": f"{raw_base}/yueying.json"}
+            0, {"name": "阅映精选聚合（推荐阅映）", "url": f"{raw_base}/yueying.json"}
         )
 
     with open(os.path.join(OUTPUT_DIR, "多仓订阅.json"), "w", encoding="utf-8") as f:

@@ -1,7 +1,7 @@
 {
   "urls": [
     {
-      "name": "阅映精选聚合（≤400，推荐阅映）",
+      "name": "阅映精选聚合（推荐阅映）",
       "url": "https://cdn.jsdelivr.net/gh/oiybu/tvbox-ysc-config@main/output/yueying.json"
     },
     {
