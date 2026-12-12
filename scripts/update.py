@@ -650,6 +650,7 @@ def probe_self_sites() -> list:
         cands = [c for c in cands if c]
 
         hit = None
+        stale = False
         seen = set()
         for home in cands:
             if home in seen:
@@ -661,10 +662,20 @@ def probe_self_sites() -> list:
                 break
             print(f"[SELF] {key}  {home} 不可用：{note}")
         if not hit:
-            print(f"[SELF] {key}  全部候选都不可用，本轮跳过")
-            continue
+            # 云端 IP 常被站点 WAF 拦（GitHub Actions 跑就不通），探不通不能把源丢掉：
+            # 沿用上次探到的域名，标 stale 让 App 照样能建源。
+            last_good = _self_abs(item.get("lastGood"))
+            if last_good:
+                print(f"[SELF] {key}  探活全失败，沿用上次域名 {last_good}（stale）")
+                hit = (last_good, last_good)
+                stale = True
+            else:
+                print(f"[SELF] {key}  全部候选都不可用，本轮跳过")
+                continue
 
         home_used, final = hit
+        if not stale:
+            item["lastGood"] = final
         site = {
             "key": key,
             "name": item.get("name") or key,
@@ -679,10 +690,23 @@ def probe_self_sites() -> list:
         }
         if home_used.rstrip("/") != final.rstrip("/"):
             site["fromHome"] = home_used          # 记一笔：这个域名是跟跳转跟出来的
+        if stale:
+            site["stale"] = True                  # 这轮没探通，域名是上次的
         out.append(site)
         print(f"[SELF] {key}  可用 → {final}"
               + (f"（由 {home_used} 跳转）" if site.get("fromHome") else ""))
+    _save_self_last_good(items)
     return out
+
+
+def _save_self_last_good(items: list) -> None:
+    """把本轮探到的域名回写到清单，供下次探不通时兜底。"""
+    try:
+        with open(SELF_SITES_FILE, "w", encoding="utf-8") as f:
+            json.dump(items, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print(f"[SELF] 回写 lastGood 失败：{e}")
 
 
 def build_yueying_selection(merged: dict, cap: int = YUEYING_CAP):
