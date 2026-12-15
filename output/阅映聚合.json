@@ -1,4 +1,5 @@
 {
+  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "wallpaper": "https://深色壁纸.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
   "headers": [
@@ -35,9 +36,8 @@
     "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
     "studentlive.migucloud.com=base-v4v6-miguvideo.e.cdn.chinamobile.com"
   ],
-  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
-  "warningText": "阅映精选版：从 1248 个聚合站点中筛出 884 个影视点播源（采集站 64、网页站 9、jar 影视源 811），按订阅轮转，全集导入阅映",
-  "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+  "warningText": "阅映精选版：从 1251 个聚合站点中筛出 886 个影视点播源（采集站 64、网页站 9、jar 影视源 813），按订阅轮转，全集导入阅映",
+  "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
   "sites": [
     {
       "key": "直播转点播",
@@ -1807,15 +1807,17 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "一起",
-      "name": "👀┃一起┃APP",
+      "key": "厂长",
+      "name": "🏭┃厂长┃影视",
       "type": 3,
-      "api": "csp_AppYQK",
+      "playerType": "2",
+      "api": "csp_Czsapp",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "filterable": 1,
+      "ext": "https://www.4kcz.com",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "seed",
@@ -1968,8 +1970,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "csp_SeedHub",
@@ -2022,13 +2024,15 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视",
+      "key": "一起",
+      "name": "👀┃一起┃APP",
       "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "光影",
@@ -2165,8 +2169,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "七新",
@@ -2219,14 +2223,13 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "荐片",
-      "name": "🎬┃荐片┃影视",
-      "api": "csp_Jianpian",
+      "key": "csp_Jpys",
+      "name": "🥇️┃金牌┃影视",
       "type": 3,
-      "playerType": "2",
-      "ext": "https://api.ztcgi.com",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_Jpys",
+      "ext": "https://m.vv3nwjk.com",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "剧圈",
@@ -2359,8 +2362,8 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "奈飞中文",
@@ -2417,13 +2420,12 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "番薯",
-      "name": "🍠┃番薯┃动漫",
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
       "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://app.omofun1.top|66dc309cbeeca454",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_Tvyb",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "咕咕",
@@ -2563,8 +2565,8 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "玩我哥哥",
@@ -2628,22 +2630,14 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "瓜子",
-      "name": "🏀┃瓜子┃体育",
+      "key": "荐片",
+      "name": "🎬┃荐片┃影视",
+      "api": "csp_Jianpian",
       "type": 3,
-      "api": "csp_GuaziTY",
-      "style": {
-        "type": "rect",
-        "ratio": 1.333
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "timeout": 12,
-      "order_num": 0,
-      "changeable": 0,
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "playerType": "2",
+      "ext": "https://api.ztcgi.com",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "海绵",
@@ -2780,8 +2774,8 @@
           "https://gzapi.unggfd5u.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "玩偶哥哥",
@@ -2845,14 +2839,13 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_Dm84",
-      "name": "🤣┃动漫┃巴士",
+      "key": "番薯",
+      "name": "🍠┃番薯┃动漫",
       "type": 3,
-      "playerType": "2",
-      "api": "csp_Dm84",
-      "ext": "https://dm84.net",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_AppGet",
+      "ext": "https://app.omofun1.top|66dc309cbeeca454",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "瓜子",
@@ -2979,8 +2972,8 @@
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "玩偶运输车",
@@ -3041,13 +3034,22 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "方舟",
-      "name": "🐷┃方舟┃动漫",
+      "key": "瓜子",
+      "name": "🏀┃瓜子┃体育",
       "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://www.cyfz.top|e72cdfd629e8895d",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_GuaziTY",
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "timeout": 12,
+      "order_num": 0,
+      "changeable": 0,
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "奶酪",
@@ -3183,8 +3185,8 @@
         "platform_version": "TP1A.220624.014",
         "user_agent": "Dart/3.11 (dart:io)"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "一起看 ",
@@ -3231,13 +3233,14 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "肥猫",
-      "name": "🐼┃肥猫┃APP",
+      "key": "csp_Dm84",
+      "name": "🤣┃动漫┃巴士",
       "type": 3,
-      "api": "csp_AppQi",
-      "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "playerType": "2",
+      "api": "csp_Dm84",
+      "ext": "https://dm84.net",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "热播",
@@ -3363,8 +3366,8 @@
           "https://www.zxfmj.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;aa4bef14eaa44d7877930a9be347ccd1"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;8deffa678a240a19633bc959339da188"
     },
     {
       "key": "央视经典",
@@ -3412,23 +3415,13 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "干饭",
-      "name": "🍚┃干饭┃APP",
+      "key": "方舟",
+      "name": "🐷┃方舟┃动漫",
       "type": 3,
-      "api": "csp_AppDrama2",
-      "ext": {
-        "appName": "小苹果",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.juechufsh.android.xpg1",
-        "host": "",
-        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-        "version": "1.0.0.3",
-        "decrypt": "0"
-      },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_AppGet",
+      "ext": "https://www.cyfz.top|e72cdfd629e8895d",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "视界",
@@ -3586,13 +3579,13 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "光盘",
-      "name": "📀┃光盘┃APP",
+      "key": "肥猫",
+      "name": "🐼┃肥猫┃APP",
       "type": 3,
       "api": "csp_AppQi",
-      "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "YpanSo",
@@ -3753,23 +3746,23 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "行动",
-      "name": "😌┃行动┃APP",
+      "key": "干饭",
+      "name": "🍚┃干饭┃APP",
       "type": 3,
       "api": "csp_AppDrama2",
       "ext": {
-        "appName": "华谊",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
+        "appName": "小苹果",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
         "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.lxf.sncgtzxyx",
+        "pkg": "com.juechufsh.android.xpg1",
         "host": "",
-        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
-        "version": "6.0.0.1",
-        "decrypt": "1"
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "0"
       },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "BpanSo",
@@ -3954,23 +3947,13 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "再来",
-      "name": "✌️┃再来┃APP",
+      "key": "光盘",
+      "name": "📀┃光盘┃APP",
       "type": 3,
-      "api": "csp_AppDrama2",
-      "ext": {
-        "appName": "电影天堂",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.dytiantang.one",
-        "host": "",
-        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
-        "version": "3.0.0.7",
-        "decrypt": "0"
-      },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_AppQi",
+      "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "抠搜",
@@ -4148,23 +4131,23 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "一碗",
-      "name": "🥣┃一碗┃APP",
+      "key": "行动",
+      "name": "😌┃行动┃APP",
       "type": 3,
       "api": "csp_AppDrama2",
       "ext": {
-        "appName": "橘汁",
+        "appName": "华谊",
         "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=",
+        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
         "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.mxj.wylcjbxyx",
+        "pkg": "com.lxf.sncgtzxyx",
         "host": "",
-        "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
-        "version": "3.0.2.4",
+        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+        "version": "6.0.0.1",
         "decrypt": "1"
       },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "UC",
@@ -4316,13 +4299,23 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "蔬菜",
-      "name": "🫛┃蔬菜┃APP",
+      "key": "再来",
+      "name": "✌️┃再来┃APP",
       "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "电影天堂",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.dytiantang.one",
+        "host": "",
+        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
+        "version": "3.0.0.7",
+        "decrypt": "0"
+      },
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "cc",
@@ -4475,12 +4468,23 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_SP360",
-      "name": "📺┃360┃官源",
+      "key": "一碗",
+      "name": "🥣┃一碗┃APP",
       "type": 3,
-      "api": "csp_SP360",
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "橘汁",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.mxj.wylcjbxyx",
+        "host": "",
+        "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
+        "version": "3.0.2.4",
+        "decrypt": "1"
+      },
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "ZPan",
@@ -4642,21 +4646,12 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_Bili",
-      "name": "🅱┃️哔哩┃合集",
+      "key": "白天鹅",
+      "name": "🦆┃天鹅┃APP",
       "type": 3,
-      "api": "csp_Bili",
-      "playerType": 2,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.333
-      },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_AppTe",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "JPan",
@@ -4817,21 +4812,12 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "MTV",
-      "name": "🎧┃明星┃MV",
+      "key": "csp_SP360",
+      "name": "📺┃360┃官源",
       "type": 3,
-      "api": "csp_Bili",
-      "playerType": 2,
-      "ext": {
-        "json": "https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.333
-      },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "api": "csp_SP360",
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "Bili",
@@ -5000,21 +4986,21 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_少儿",
-      "name": "📚┃少儿┃教育",
+      "key": "csp_Bili",
+      "name": "🅱┃️哔哩┃合集",
       "type": 3,
       "api": "csp_Bili",
       "playerType": 2,
       "ext": {
-        "json": "https://img2.gelonghui.com/library/1903b-eb0f1675-2437-4e72-bcf0-427b1626d79fnull",
+        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt",
         "cookie": ""
       },
       "style": {
         "type": "rect",
         "ratio": 1.333
       },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "多多",
@@ -5151,21 +5137,21 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_小学",
-      "name": "📚┃小学┃课堂",
+      "key": "MTV",
+      "name": "🎧┃明星┃MV",
       "type": 3,
       "api": "csp_Bili",
       "playerType": 2,
       "ext": {
-        "json": "https://img2.gelonghui.com/library/a1140-144855fe-3eaa-44f3-b689-6812c233de54null",
+        "json": "https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull",
         "cookie": ""
       },
       "style": {
         "type": "rect",
         "ratio": 1.333
       },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "吃瓜",
@@ -5308,21 +5294,21 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_初中",
-      "name": "📚┃初中┃课堂",
+      "key": "csp_少儿",
+      "name": "📚┃少儿┃教育",
       "type": 3,
       "api": "csp_Bili",
       "playerType": 2,
       "ext": {
-        "json": "https://img2.gelonghui.com/library/ba156-73e16cad-8257-4f33-b8c0-e051e72e546dnull",
+        "json": "https://img2.gelonghui.com/library/1903b-eb0f1675-2437-4e72-bcf0-427b1626d79fnull",
         "cookie": ""
       },
       "style": {
         "type": "rect",
         "ratio": 1.333
       },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "MTV",
@@ -5477,21 +5463,21 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
-      "key": "csp_高中",
-      "name": "📚┃高中┃课堂",
+      "key": "csp_小学",
+      "name": "📚┃小学┃课堂",
       "type": 3,
       "api": "csp_Bili",
       "playerType": 2,
       "ext": {
-        "json": "https://img2.gelonghui.com/library/e44b3-4a82ab48-e014-49b2-bb66-ee5207e8f195null",
+        "json": "https://img2.gelonghui.com/library/a1140-144855fe-3eaa-44f3-b689-6812c233de54null",
         "cookie": ""
       },
       "style": {
         "type": "rect",
         "ratio": 1.333
       },
-      "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
-      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "Biliych",
@@ -5637,6 +5623,23 @@
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
+      "key": "csp_初中",
+      "name": "📚┃初中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/ba156-73e16cad-8257-4f33-b8c0-e051e72e546dnull",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
+    },
+    {
       "key": "少儿教育",
       "name": "📚少儿┃教育",
       "type": 3,
@@ -5775,6 +5778,23 @@
       "filterable": 1,
       "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
+      "key": "csp_高中",
+      "name": "📚┃高中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/e44b3-4a82ab48-e014-49b2-bb66-ee5207e8f195null",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+      "jar": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎"
     },
     {
       "key": "小学课堂",
@@ -13727,7 +13747,7 @@
   ],
   "rules": [
     {
-      "name": "量非",
+      "name": "♻️量非",
       "hosts": [
         "lz",
         "vip.lz",
@@ -13743,7 +13763,7 @@
       ]
     },
     {
-      "name": "索尼",
+      "name": "♻️索尼",
       "hosts": [
         "suonizy",
         "qrssv.com"
@@ -13754,7 +13774,7 @@
       ]
     },
     {
-      "name": "乐视",
+      "name": "♻️乐视",
       "hosts": [
         "leshiyun"
       ],
@@ -13763,7 +13783,7 @@
       ]
     },
     {
-      "name": "优质",
+      "name": "♻️优质",
       "hosts": [
         "yzzy",
         "playback"
@@ -13776,7 +13796,7 @@
       ]
     },
     {
-      "name": "快看",
+      "name": "♻️快看",
       "hosts": [
         "kuaikan",
         "vip.kuaikan"
@@ -13788,7 +13808,7 @@
       ]
     },
     {
-      "name": "360",
+      "name": "♻️360",
       "hosts": [
         "lyhuicheng"
       ],
@@ -13798,7 +13818,7 @@
       ]
     },
     {
-      "name": "开源棋牌",
+      "name": "♻️开源棋牌",
       "hosts": [
         "askzycdn",
         "jkunbf",
@@ -13811,7 +13831,7 @@
       ]
     },
     {
-      "name": "暴风",
+      "name": "♻️暴风",
       "hosts": [
         "bfengbf.com",
         "bfzy",
@@ -13823,7 +13843,7 @@
       ]
     },
     {
-      "name": "农民",
+      "name": "♻️农民",
       "hosts": [
         "toutiaovod.com"
       ],
@@ -13832,7 +13852,7 @@
       ]
     },
     {
-      "name": "火山",
+      "name": "♻️火山",
       "hosts": [
         "huoshan.com"
       ],
@@ -13841,7 +13861,7 @@
       ]
     },
     {
-      "name": "抖音",
+      "name": "♻️抖音",
       "hosts": [
         "douyin.com"
       ],
@@ -13850,7 +13870,7 @@
       ]
     },
     {
-      "name": "磁力",
+      "name": "♻️磁力",
       "hosts": [
         "magnet"
       ],
@@ -13861,7 +13881,7 @@
       ]
     },
     {
-      "name": "饭团点击",
+      "name": "♻️饭团点击",
       "hosts": [
         "dadagui",
         "freeok",
@@ -13872,7 +13892,7 @@
       ]
     },
     {
-      "name": "毛驴点击",
+      "name": "♻️毛驴点击",
       "hosts": [
         "www.maolvys.com"
       ],
@@ -14244,6 +14264,17 @@
       ]
     },
     {
+      "name": "索尼",
+      "hosts": [
+        "suonizy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:15.1666,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:15.2666,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
+      ]
+    },
+    {
       "name": "星星",
       "hosts": [
         "aws.ulivetv.net"
@@ -14251,6 +14282,15 @@
       "regex": [
         "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY",
         "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:9,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    },
+    {
+      "name": "农民",
+      "hosts": [
+        "toutiaovod.com"
+      ],
+      "regex": [
+        "video/tos/cn"
       ]
     },
     {
@@ -14264,6 +14304,35 @@
         "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
         "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:18.5333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
         "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
+      ]
+    },
+    {
+      "name": "暴风",
+      "hosts": [
+        "bfzy",
+        "s5.bfzycdn"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
+      ]
+    },
+    {
+      "name": "火山",
+      "hosts": [
+        "huoshan.com"
+      ],
+      "regex": [
+        "item_id="
+      ]
+    },
+    {
+      "name": "抖音",
+      "hosts": [
+        "douyin.com"
+      ],
+      "regex": [
+        "is_play_url="
       ]
     },
     {
@@ -14293,6 +14362,26 @@
       ]
     },
     {
+      "name": "饭团点击",
+      "hosts": [
+        "dadagui",
+        "freeok",
+        "dadagui"
+      ],
+      "script": [
+        "document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();"
+      ]
+    },
+    {
+      "name": "毛驴点击",
+      "hosts": [
+        "www.maolvys.com"
+      ],
+      "script": [
+        "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
+      ]
+    },
+    {
       "name": "量子非凡",
       "hosts": [
         "lz",
@@ -14306,6 +14395,89 @@
       "regex": [
         "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
         "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.600000,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    },
+    {
+      "name": "乐视",
+      "hosts": [
+        "leshiyun"
+      ],
+      "regex": [
+        "15.92"
+      ]
+    },
+    {
+      "name": "优质",
+      "hosts": [
+        "yzzy",
+        "playback"
+      ],
+      "regex": [
+        "16.63",
+        "18.66",
+        "17.66",
+        "19.13"
+      ]
+    },
+    {
+      "name": "快看",
+      "hosts": [
+        "kuaikan",
+        "vip.kuaikan"
+      ],
+      "regex": [
+        "15.32",
+        "15.231",
+        "18.066"
+      ]
+    },
+    {
+      "name": "360",
+      "hosts": [
+        "lyhuicheng"
+      ],
+      "regex": [
+        "#EXTINF.*?\\s+.*?hrz8QcR9.*?\\.ts\\s+",
+        "#EXT-X-KEY:METHOD=NONE[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    },
+    {
+      "name": "开源棋牌",
+      "hosts": [
+        "askzycdn",
+        "jkunbf",
+        "bfikuncdn",
+        "bfaskcdn"
+      ],
+      "regex": [
+        "#EXT-X-KEY:METHOD=NONE\r*\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXT-X-KEY:METHOD=AES-128,URI=\"[^\"]+\"\r*\n*#EXTINF:3.333,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    },
+    {
+      "name": "磁力",
+      "hosts": [
+        "magnet"
+      ],
+      "regex": [
+        "更多",
+        "请访问",
+        "example",
+        "社 區",
+        "x u u",
+        "直 播",
+        "更 新",
+        "社 区",
+        "有趣",
+        "有 趣",
+        "英皇体育",
+        "全中文AV在线",
+        "澳门皇冠赌场",
+        "哥哥快来",
+        "美女荷官",
+        "裸聊",
+        "新片首发",
+        "UUE29"
       ]
     },
     {

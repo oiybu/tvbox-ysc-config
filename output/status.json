@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15 11:38:28",
+  "updated_at": "2026-12-15 23:38:04",
   "repo": "oiybu/tvbox-ysc-config",
   "sources": [
     {
       "id": "feimao",
       "name": "肥猫",
       "ok": true,
-      "used_url": "https://6296.kstore.vip/facat.json",
+      "used_url": "http://肥猫.net/tv",
       "error": null
     },
     {
@@ -152,14 +152,14 @@
     }
   ],
   "merge": {
-    "raw_sites": 1592,
-    "kept_sites": 1248,
+    "raw_sites": 1595,
+    "kept_sites": 1251,
     "dup_sites": 326,
     "dropped_local": 10,
     "dropped_empty": 8,
-    "csp_sites": 1291,
+    "csp_sites": 1294,
     "maccms_sites": 280,
     "type4_sites": 3,
-    "sites_with_jar": 1284
+    "sites_with_jar": 1287
   }
 }
