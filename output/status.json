@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:44:30",
+  "updated_at": "2026-12-17 22:47:30",
   "repo": "oiybu/tvbox-ysc-config",
   "sources": [
     {
@@ -153,8 +153,8 @@
   ],
   "merge": {
     "raw_sites": 1606,
-    "kept_sites": 1255,
-    "dup_sites": 333,
+    "kept_sites": 1256,
+    "dup_sites": 332,
     "dropped_local": 10,
     "dropped_empty": 8,
     "csp_sites": 1294,
