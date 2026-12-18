@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:44:58",
+  "updated_at": "2026-12-18 22:45:10",
   "repo": "oiybu/tvbox-ysc-config",
   "sources": [
     {
@@ -140,8 +140,9 @@
       "id": "cnb_jsm",
       "name": "CNB-jsm",
       "ok": true,
-      "used_url": "https://cnb.cool/fish2035/pg/-/git/raw/main/jsm.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "403 Client Error: Forbidden for url: https://cnb.cool/fish2035/pg/-/git/raw/main/jsm.json",
+      "cached": true
     },
     {
       "id": "wangxiaoer",

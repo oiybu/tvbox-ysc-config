@@ -14,7 +14,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-18 10:44:58（北京时间） · 成功 **20/21** 个源
+> 🔄 最近更新：2026-12-18 22:45:10（北京时间） · 成功 **20/21** 个源
 > 📦 聚合站点 **1256** 个（原始 1606，去重 332，csp_ 蜘蛛 1294，采集站 291，剔除本机代理 10、空壳 8）
 
 | 配置源 | 状态 | 使用地址 |
@@ -38,7 +38,7 @@
 | 小湖伴 | ✅ 成功 | `https://jijietvbox.lol/tv/xiaohuban.json` |
 | 极恶论坛CNS | ✅ 成功 | `https://jijietvbox.lol/jieluntan-cns.json` |
 | clun | ✅ 成功 | `https://clun.top/box.json` |
-| CNB-jsm | ✅ 成功 | `https://cnb.cool/fish2035/pg/-/git/raw/main/jsm.json` |
+| CNB-jsm | 📦 缓存 | 上次成功配置（本次未抓到，沿用缓存） |
 | 王小二 | ✅ 成功 | `https://jijietvbox.lol/tv/wangxiaoer.json` |
 <!-- STATUS_END -->
 
