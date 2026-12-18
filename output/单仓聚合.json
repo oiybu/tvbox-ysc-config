@@ -9839,8 +9839,8 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "师兄",
@@ -9859,8 +9859,8 @@
         "platform_version": "TP1A.220624.014",
         "user_agent": "Dart/3.11 (dart:io)"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "蓝鹰",
@@ -9876,8 +9876,8 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "闪电",
@@ -9895,8 +9895,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "指南",
@@ -9911,8 +9911,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "泡沫",
@@ -9931,8 +9931,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "瓜子影视",
@@ -9952,8 +9952,8 @@
           "https://gzapi.unggfd5u.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "厂长影视",
@@ -9964,16 +9964,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "巴士动漫",
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "荐片",
@@ -9985,8 +9985,8 @@
           "https://www.zxfmj.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "世界听书",
@@ -10009,8 +10009,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "少儿教育",
@@ -10028,8 +10028,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "小学课堂",
@@ -10047,8 +10047,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "初中课堂",
@@ -10066,8 +10066,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "高中课堂",
@@ -10085,8 +10085,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "name": "🔥┃豆瓣┃主线：http://嗷呜.cc/tv",

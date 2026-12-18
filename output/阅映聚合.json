@@ -1990,8 +1990,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "csp_SeedHub",
@@ -2189,8 +2189,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "七新",
@@ -2382,8 +2382,8 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "奈飞中文",
@@ -2585,8 +2585,8 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "玩我哥哥",
@@ -2794,8 +2794,8 @@
           "https://gzapi.unggfd5u.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "玩偶哥哥",
@@ -2992,8 +2992,8 @@
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "玩偶运输车",
@@ -3205,8 +3205,8 @@
         "platform_version": "TP1A.220624.014",
         "user_agent": "Dart/3.11 (dart:io)"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "一起看 ",
@@ -3386,8 +3386,8 @@
           "https://www.zxfmj.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;bdad398303a38c5ae0715baf490fa484"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;443ed322062ff4945c34de48a5b16c35"
     },
     {
       "key": "央视经典",
