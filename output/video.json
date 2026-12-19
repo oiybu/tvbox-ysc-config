@@ -1,6 +1,6 @@
 {
   "name": "video",
-  "generated": "2026-12-19T07:55:11Z",
+  "generated": "2026-12-19T07:58:35Z",
   "count": 110,
   "warningText": "本仓库仅用于学习、研究与技术交流，所有源地址均来自互联网公开信息，不存储、制作或传播任何音视频内容，不提供下载或破解服务；相关内容版权归原网站及权利人所有。使用者应遵守当地法律法规，不得用于商业或违法用途，因使用本仓库产生的责任由使用者自行承担。如权利人认为内容侵犯权益，请通过仓库 Issues 联系，核实后及时移除。",
   "sites": [
@@ -17,8 +17,7 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "code-maccms-ffzy",
@@ -66,8 +65,7 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "code-maccms-360zy",
@@ -98,8 +96,7 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "code-tsukimi",
@@ -235,8 +232,7 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "self-media_mx737xmunjo009",
@@ -300,7 +296,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-media_mx73fn1lpunfu0",
@@ -680,7 +677,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-media_mx7euevckyl1",
@@ -807,7 +805,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-media_mx7fxya5iplx",
@@ -1337,7 +1336,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-1d4ec12a",
@@ -1371,7 +1371,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-0d3873dc",
@@ -3117,8 +3118,7 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "self-f1007ee3",
@@ -3733,8 +3733,7 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
       },
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "self-qukanba",
@@ -4419,7 +4418,8 @@
       "headers": {},
       "updateMode": "auto",
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-dp30",
@@ -4436,7 +4436,8 @@
       "headers": {},
       "updateMode": "auto",
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-guaziys",
@@ -4472,8 +4473,7 @@
       "headers": {},
       "updateMode": "local",
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     }
   ]
 }
