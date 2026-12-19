@@ -1,0 +1,295 @@
+{
+  "name": "comic",
+  "generated": "2026-12-19T07:55:11Z",
+  "count": 6,
+  "warningText": "本仓库仅用于学习、研究与技术交流，所有源地址均来自互联网公开信息，不存储、制作或传播任何音视频内容，不提供下载或破解服务；相关内容版权归原网站及权利人所有。使用者应遵守当地法律法规，不得用于商业或违法用途，因使用本仓库产生的责任由使用者自行承担。如权利人认为内容侵犯权益，请通过仓库 Issues 联系，核实后及时移除。",
+  "sources": [
+    {
+      "id": "self-bs_1ca8205a",
+      "kind": "comic",
+      "name": "拷贝漫画（优+++）",
+      "adapter": "rule",
+      "origin": "https://www.kaobei.org/",
+      "enabled": true,
+      "weight": 0,
+      "ext": {
+        "searchUrl": "statics/search.aspx?key={{java.encodeURI(key)}}&page={{page}}",
+        "ruleSearch": {
+          "author": "//p[@class=\"author\"]/span/a/text()\n@js: \na = result.split(\"\\n\");\nif (a.length > 1){\n    a.join(\", \");\n}else{ result }",
+          "bookList": "//ul[@class=\"mh-list col7\"]/li",
+          "bookUrl": "//div[@class=\"mh-item-tip\"]/a/@href",
+          "coverUrl": "//p[@class=\"mh-cover tip\"])/@style\n@js: result.match(/url\\((http[^)]+)\\)/)[1]",
+          "intro": "//div[@class=\"desc\"]/text()",
+          "lastChapter": "//div[@class=\"mh-item-tip-detali\"]/p[@class=\"chapter\"]/a/text()",
+          "name": "//div[@class=\"mh-item-tip\"]/a/@title"
+        },
+        "ruleExplore": {},
+        "ruleBookInfo": {
+          "coverUrl": "//div[@class=\"cover\"]/img/@src",
+          "intro": "//p[@id=\"a_closes\"]/text()"
+        },
+        "ruleToc": {
+          "chapterList": "//div[@id=\"chapterlistload\"]/ul/li/a",
+          "chapterName": "/text()",
+          "chapterUrl": "/@href"
+        },
+        "ruleContent": {
+          "content": "@js: \nlet s = result.match(/var qTcms_S_m_murl_e=\"([^\"]+)\";/)[1]\ns = java.base64Decode(s);\ns = s.match(/http:\\/\\/.+?\\.jpg/g);\ns.map(a=>`<img src=\"${a}\">`).join(\"\\n\");"
+        },
+        "comment": "作者: wwwcloger",
+        "lastUpdateTime": 1787015011309,
+        "enabledCookieJar": true,
+        "group": "漫画 书源",
+        "adoptedFrom": "bs_1ca8205a",
+        "key": "self:self-bs_1ca8205a"
+      },
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3",
+        "Referer": "https://www.kaobei.org/"
+      },
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-bs_5a8cf02a",
+      "kind": "comic",
+      "name": "包子漫画（优+++）",
+      "adapter": "rule",
+      "origin": "https://cn.bzmanga.com",
+      "enabled": true,
+      "weight": 0,
+      "ext": {
+        "searchUrl": "https://cn.bzmanga.com/search?q={{key}}",
+        "exploreUrl": "<js>\nvar sort = [];\nvar push = function(title, url, type1, type2) {\n    sort.push({\n        title: title,\n        url: url,\n        style: {\n            layout_flexGrow: type1,\n            layout_flexBasisPercent: type2\n        }\n    });\n};\n\nvar typeNames = [\"全部\", \"恋爱\", \"纯爱\", \"古风\", \"异能\", \"悬疑\", \"剧情\", \"科幻\", \"奇幻\", \"玄幻\", \"穿越\", \"冒险\", \"推理\", \"武侠\", \"格斗\", \"战争\", \"热血\", \"搞笑\", \"大女主\", \"都市\", \"总裁\", \"后宫\", \"日常\", \"韩漫\", \"少年\", \"其它\"];\nvar types = [\"all\",\"lianai\",\"chunai\",\"gufeng\",\"yineng\",\"xuanyi\",\"juqing\",\"kehuan\",\"qihuan\",\"xuanhuan\",\"chuanyue\",\"mouxian\",\"tuili\",\"wuxia\",\"gedou\",\"zhanzheng\",\"rexie\",\"gaoxiao\",\"danuzhu\",\"dushi\",\"zongcai\",\"hougong\",\"richang\",\"hanman\",\"shaonian\",\"qita\"];\n\ntypeNames.forEach(function(item, index) {\n    var url = \"https://cn.bzmanga.com/api/bzmhq/amp_comic_list?type=\" + types[index] + \"&region=all&filter=&page={{page}}&limit=36&language=cn&__amp_source_origin=https://cn.bzmanga.com\";\n    push(item, url, 1, 0.25);\n});\nJSON.stringify(sort)\n</js>",
+        "ruleSearch": {
+          "author": "class.tags text-truncate@text",
+          "bookList": "class.comics-card pure-u-1-2 pure-u-sm-1-2 pure-u-md-1-4 pure-u-lg-1-6",
+          "bookUrl": "class.comics-card pure-u-1-2 pure-u-sm-1-2 pure-u-md-1-4 pure-u-lg-1-6@tag.a@href",
+          "coverUrl": "tag.amp-img.0@src",
+          "kind": "class.tabs cls@text",
+          "lastChapter": "class.comics-chapters__item.0@text",
+          "name": "class.comics-card__title text-truncate@text"
+        },
+        "ruleExplore": {
+          "author": "$.author",
+          "bookList": "$.items[*]",
+          "bookUrl": "https://cn.bzmanga.com/comic/{{$.comic_id}}",
+          "coverUrl": "https://static-tw.baozimh.com/cover/{{$.topic_img}}",
+          "kind": "$.type_names",
+          "name": "$.name"
+        },
+        "ruleBookInfo": {
+          "author": "class.comics-detail__author@text",
+          "coverUrl": "tag.amp-img.0@src",
+          "init": "<js>java.t2s(result)</js>",
+          "intro": "class.comics-detail__desc overflow-hidden@text",
+          "kind": "class.tag-list@text",
+          "lastChapter": "class.comics-chapters__item.0@text",
+          "name": "class.comics-detail__title@text",
+          "tocUrl": "class.pure-u-1-1 pure-u-sm-1-2 pure-u-md-1-3 pure-u-lg-1-4 comics-chapters@tag.a@harf@class.comics-chapters__item@text"
+        },
+        "ruleToc": {
+          "chapterList": "<js>java.t2s(result)</js>\nclass.pure-u-1-1 pure-u-sm-1-2 pure-u-md-1-3 pure-u-lg-1-4 comics-chapters",
+          "chapterName": "tag.span@text",
+          "chapterUrl": "tag.a@href"
+        },
+        "ruleContent": {
+          "content": "@js:\nlet n =java.getElements('class.comic-contain@amp-img')\nlet c=[];\n    Array.from(n).forEach(x=>{\n    c.push({\n    link:x.attr('data-src')\n})    \n}) \nvar imgTags = c.map(item => `<img src=\"${item.link}\">`).join('\\n');\n    imgTags;",
+          "imageStyle": "FULL",
+          "title": "class.title"
+        },
+        "lastUpdateTime": 1790880419713,
+        "enabledCookieJar": false,
+        "group": "漫画 书源",
+        "adoptedFrom": "bs_5a8cf02a",
+        "key": "self:self-bs_5a8cf02a"
+      },
+      "headers": {},
+      "selfBuilt": true,
+      "searchable": 1,
+      "stale": true
+    },
+    {
+      "id": "self-bs_1366b3e1",
+      "kind": "comic",
+      "name": "名著阅读（优+++）",
+      "adapter": "rule",
+      "origin": "https://api.520diandu.com/",
+      "enabled": true,
+      "weight": 0,
+      "ext": {
+        "searchUrl": "https://api.520diandu.com/api/read/allReadBooks?uid=&key=&name={{key}}&page={{page}}&cv=134&from=app",
+        "exploreUrl": "[{\"title\":\"📚全部书籍\",\"url\":\"https://api.520diandu.com/api/read/allReadBooks?uid=&key=&page={{page}}&cv=134&from=web\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}}]",
+        "ruleSearch": {
+          "bookList": "$..books[*]",
+          "bookUrl": "https://api.520diandu.com/api/read/readAllPages?uid=&key=&cv=134&from=web&bid={{$.id}}",
+          "checkKeyWord": "封神",
+          "coverUrl": "$.famous",
+          "intro": "$.title",
+          "name": "$.book_name"
+        },
+        "ruleExplore": {},
+        "ruleBookInfo": {},
+        "ruleToc": {
+          "chapterList": "$.data",
+          "chapterName": "$.page",
+          "chapterUrl": "$.pic@put:{img:pic}"
+        },
+        "ruleContent": {
+          "content": "@get:{img}@js:headers={\"headers\":{\"Referer\":baseUrl}};\nresult.split(\"\\n\").map(x=>'<img src=\\\"'+x+','+JSON.stringify(headers)+'\\\">').join(\"\\n\")"
+        },
+        "lastUpdateTime": 1787902173768,
+        "enabledCookieJar": true,
+        "group": "漫画 书源",
+        "adoptedFrom": "bs_1366b3e1",
+        "key": "self:self-bs_1366b3e1"
+      },
+      "headers": {},
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-bs_4bdd292f",
+      "kind": "comic",
+      "name": "爱轻写真（优+）",
+      "adapter": "rule",
+      "origin": "https://www.635k.com/##@Mengteen",
+      "enabled": true,
+      "weight": 0,
+      "ext": {
+        "searchUrl": "/search/{{page}}_2.html",
+        "exploreUrl": "[\n{\"title\": \"首页\",\"url\": \"http://www.635k.com/\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"绅士摄影\",\"url\": \"/shenshiSHENSHIjinjiqihua_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"SSA丝社\",\"url\": \"/ssasishe_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"Ligui丽柜\",\"url\": \"/liguiligui_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"异思趣向\",\"url\": \"/IESSyisiquxiang_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"丝慕SMOU\",\"url\": \"/simusmou_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"克拉女神\",\"url\": \"/kelanvshenKelagirls_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"丝意SIEE\",\"url\": \"/siyiSIEE_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"丝袜套图\",\"url\": \"/siwataotu_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"慕丝女郎\",\"url\": \"/musinvlang_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}},\n{\"title\": \"梦丝女神\",\"url\": \"/mengsinvshen_{{page}}.html\",\n\"style\": {\"layout_flexGrow\": 1,\n\"layout_flexBasisPercent\": 0.25\n}}\n]",
+        "ruleSearch": {
+          "author": ".item-meta@text",
+          "bookList": "#post_list_box@li",
+          "bookUrl": "h2@a@href",
+          "checkKeyWord": "写真",
+          "coverUrl": "img@src",
+          "intro": "<br>🌟\n<br>📆{{@@.ltim@text}} 发布\n<br>{{\"🏄Mengteen ©2025\"}}",
+          "name": "h2@a@text"
+        },
+        "ruleExplore": {},
+        "ruleBookInfo": {
+          "kind": "span@text",
+          "tocUrl": ".all-page@a@href"
+        },
+        "ruleToc": {
+          "chapterList": "ul@li",
+          "chapterName": "text",
+          "chapterUrl": "href"
+        },
+        "ruleContent": {
+          "content": "@js: \nlet pics=java.getString('img@src'); \nlet p=String(pics).split(\"\\n\").map(i=>`<img src=\"${i}\">`).join(\"\\n\");\np;",
+          "imageStyle": "FULL"
+        },
+        "comment": "源社区：@Mengteen  2025.11.22原创\n二传二创或者是其它问题请联系我。\n我邮箱:[xxxmgqxxx@vip.qq.com]\n我QQ:99737563(备注来意)\n1.不需要挂🪜子,不排除个别地方网络加载可能有点慢或者是需要挂🪜子才能访问，别急！\n2.发现是按我个人喜欢,你也可以自行创建你个人喜欢的。",
+        "lastUpdateTime": 1766316449562,
+        "enabledCookieJar": false,
+        "group": "漫画 书源",
+        "adoptedFrom": "bs_4bdd292f",
+        "key": "self:self-bs_4bdd292f"
+      },
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; 2211133C Build/TKQ1.220905.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36"
+      },
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-bs_de22478",
+      "kind": "comic",
+      "name": "武芊漫画（优+）",
+      "adapter": "rule",
+      "origin": "https://comic.mkzcdn.com",
+      "enabled": true,
+      "weight": 0,
+      "ext": {
+        "searchUrl": "https://comic.mkzcdn.com/search/keyword/?keyword={{key}}&page_num={{page}}&page_size=20",
+        "exploreUrl": "@js:\nlet url = 'https://comic.mkzcdn.com/search/filter/?audience=0&order=sort&page_num={{page}}&page_size=18&theme_id=class'\nlet class_name=\"全部&修真&霸总&恋爱&校园&冒险&搞笑&生活&热血&架空&后宫&玄幻&悬疑&恐怖&灵异&动作&科幻&战争&古风&穿越&竞技&励志&同人&真人\".split(\"&\");\nlet class_url=\"0&2&1&3&4&5&6&7&8&9&10&12&13&14&15&16&17&18&19&20&21&23&24&26\".split(\"&\")\n\nlet sort_name='推荐&最热&最新'.split(\"&\")\nlet sort_url='3&1&2'.split(\"&\")\nlet model = (title,url,num)=>{\n    return {title:title,url:url,style:{layout_flexGrow:1,layout_flexBasisPercent:num}}\n}\n\ntop=[{\"title\":\"热门人气\",\"url\":\"https://comic.mkzcdn.com/search/filter/?order=1&page_num={{page}}&page_size=12\",\"style\":{\"layout_flexBasisPercent\":0.4,\"layout_flexGrow\":1}},\n{\"title\":\"更新时间\",\"url\":\"https://comic.mkzcdn.com/search/filter/?order=2&page_num={{page}}&page_size=12\",\"style\":{\"layout_flexBasisPercent\":0.4,\"layout_flexGrow\":1}}]\n\nlet list = []\nlist=list.concat(top)\n\nfor (let i = 0; i < sort_name.length; i++) {\n    list.push(model(\"══ \" + sort_name[i] + \" ══\",\"\",1))\n    for (let j = 0; j < class_name.length; j++) {\n        let t = url.replace(\"sort\",`${sort_url[i]}`).replace(\"class\",`${class_url[j]}`)\n        list.push(model(class_name[j],t,0.2))\n    }\n}\nJSON.stringify(list)",
+        "ruleSearch": {
+          "author": "$.author_title",
+          "bookList": "$..list[*]",
+          "bookUrl": "https://comic.mkzcdn.com/comic/info/?comic_id={{$.comic_id}}",
+          "coverUrl": "$.cover",
+          "intro": "$.feature",
+          "lastChapter": "$.chapter_title",
+          "name": "$.title"
+        },
+        "ruleExplore": {},
+        "ruleBookInfo": {
+          "intro": "$..content##^##<br/>",
+          "kind": "$..theme_id\n@js:\nlet class_name=\"全部&修真&霸总&恋爱&校园&冒险&搞笑&生活&热血&架空&后宫&玄幻&悬疑&恐怖&灵异&动作&科幻&战争&古风&穿越&竞技&励志&同人&真人\".split(\"&\");\nlet class_url=\"0&2&1&3&4&5&6&7&8&9&10&12&13&14&15&16&17&18&19&20&21&23&24&26\".split(\"&\");\nlet map = {};\nfor(let i=0; i<class_url.length; i++){\n    map[class_url[i]] = class_name[i];\n}\nlet res = result.toString().replace(/\\[|\\]/g, '').split(/[,\\s]+/);\nlet tags = [];\nfor(let i=0; i<res.length; i++){\n    let id = res[i].trim();\n    if(map[id] && map[id] !== \"全部\"){\n        tags.push(map[id]);\n    }\n}\nArray.from(new Set(tags)).join(\" \");",
+          "name": "@put:{comic_id:$..comic_id}",
+          "tocUrl": "https://comic.mkzcdn.com/chapter/v1/?comic_id={{$..comic_id}}"
+        },
+        "ruleToc": {
+          "chapterList": "$.data",
+          "chapterName": "$.title",
+          "chapterUrl": "https://comic.mkzcdn.com/chapter/content/?chapter_id={{$.chapter_id}}&comic_id=@get:{comic_id}",
+          "updateTime": "$..start_time\n@js:\"🕗 \"+java.timeFormat(result*1000)+\"    \"+(new Date(result*1000)>new Date()?\"❗️未发布\":\"\")"
+        },
+        "ruleContent": {
+          "content": "$.data[*].image\n@js:\nresult.split(\"\\n\").map(x=>'<img src=\"'+x+'\">').join(\"\\n\")"
+        },
+        "lastUpdateTime": 1786578098429,
+        "enabledCookieJar": false,
+        "group": "漫画 书源",
+        "adoptedFrom": "bs_de22478",
+        "key": "self:self-bs_de22478"
+      },
+      "headers": {},
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-bs_96f365b",
+      "kind": "comic",
+      "name": "腾讯漫画（优+）",
+      "adapter": "rule",
+      "origin": "https://ac.qq.com",
+      "enabled": true,
+      "weight": 0,
+      "ext": {
+        "searchUrl": "https://ac.qq.com/Comic/searchList?search={{key}}",
+        "exploreUrl": "恋爱::https://ac.qq.com/Comic/all/theme/105/page/{{page}}\n玄幻::https://ac.qq.com/Comic/all/theme/101/page/{{page}}\n异能::https://ac.qq.com/Comic/all/theme/103/page/{{page}}\n恐怖::https://ac.qq.com/Comic/all/theme/110/page/{{page}}\n剧情::https://ac.qq.com/Comic/all/theme/106/page/{{page}}\n科幻::https://ac.qq.com/Comic/all/theme/108/page/{{page}}\n悬疑::https://ac.qq.com/Comic/all/theme/112/page/{{page}}\n奇幻::https://ac.qq.com/Comic/all/theme/102/page/{{page}}\n冒险::https://ac.qq.com/Comic/all/theme/104/page/{{page}}\n犯罪::https://ac.qq.com/Comic/all/theme/111/page/{{page}}\n动作::https://ac.qq.com/Comic/all/theme/109/page/{{page}}\n日常::https://ac.qq.com/Comic/all/theme/113/page/{{page}}\n竞技::https://ac.qq.com/Comic/all/theme/114/page/{{page}}\n武侠::https://ac.qq.com/Comic/all/theme/115/page/{{page}}\n历史::https://ac.qq.com/Comic/all/theme/116/page/{{page}}\n战争::https://ac.qq.com/Comic/all/theme/117/page/{{page}}\n\n月票榜::https://ac.qq.com/Rank/comicRank/type/mt\n飙升榜::https://ac.qq.com/Rank/comicRank/type/rise\n新作榜::https://ac.qq.com/Rank/comicRank/type/new\n畅销榜::https://ac.qq.com/Rank/comicRank/type/pay",
+        "ruleSearch": {
+          "author": "class.ret-works-author@text",
+          "bookList": ".mod_book_list@tag.li||.ret-search-list@tag.li||class.rank-ul@li||ol@li",
+          "bookUrl": "a@href",
+          "coverUrl": "tag.img@data-original",
+          "intro": "class.ret-works-decs@text",
+          "kind": "class.comic-tag@text",
+          "lastChapter": "class.mod-cover-list-text@text||class.mod_book_update@text##更新",
+          "name": "h4@text||h3@a@text||a@text"
+        },
+        "ruleExplore": {},
+        "ruleBookInfo": {
+          "author": "class.first@text##作者：",
+          "coverUrl": "class.works-cover@img@src",
+          "intro": "class.works-intro-short@text",
+          "kind": "id.special_bg@tag.div.0@tag.p.0@tag.a!0@text",
+          "lastChapter": "class.works-ft-new@text##\\[|\\]",
+          "name": "class.works-intro-title@text"
+        },
+        "ruleToc": {
+          "chapterList": "class.chapter-page-all@span",
+          "chapterName": "i@class&&tag.a@text@js:result.replace(/ui-icon-pay/g,'💲').replace(/ui-icon-free/g,'').replace(/ui-icon-wnew/g,'').replace(/\\s*/g,'')",
+          "chapterUrl": "tag.a@href"
+        },
+        "ruleContent": {
+          "content": "@js:\ndata=result.match(/DATA = '(.*?)'/)[1];\nnonce=result.match(/<script>\\s*window.*?=(.*?)\\s*<\\/script>/)[1];\nnonce=eval(nonce);\nvar N = String(nonce).match(/\\d+\\w+/);\njlen=N.length;\nwhile(jlen){\njlen -= 1;\njlocate = parseInt(N[jlen].match(/(\\d+)/)[0]) &255;\njstr = N[jlen].replace(/\\d+/g,'');\ndata=data.substring(0,parseInt(jlocate))+data.substring(parseInt(jlocate)+jstr.length,data.length)}\npiclist=eval(java.base64Decode(data).match(/\"picture\":(\\[{\".*\\])/)[1]);\nhtml='';\nfor(i in piclist){\nhtml += '<img src=\"'+piclist[i].url+'\">\\n'\n}\nhtml",
+          "imageStyle": "FULL"
+        },
+        "lastUpdateTime": 1787713785672,
+        "loginUrl": "https://ac.qq.com/login.shtml?redir=https://ac.qq.com/Home",
+        "enabledCookieJar": false,
+        "group": "正版漫画 书源",
+        "adoptedFrom": "bs_96f365b",
+        "key": "self:self-bs_96f365b"
+      },
+      "headers": {},
+      "selfBuilt": true,
+      "searchable": 1
+    }
+  ]
+}
