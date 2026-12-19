@@ -1,0 +1,200 @@
+{
+  "name": "video",
+  "generated": "2026-12-19T07:22:56Z",
+  "count": 12,
+  "sites": [
+    {
+      "key": "cz4k",
+      "name": "厂长资源",
+      "type": 0,
+      "api": "https://www.4kcz.com",
+      "adapter": "cz4k",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {},
+      "selfBuilt": true,
+      "updateMode": "auto",
+      "stale": true
+    },
+    {
+      "key": "kankanji",
+      "name": "看看记",
+      "type": 0,
+      "api": "https://www.kankanji.pro",
+      "adapter": "maccmsps",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "paths": {
+          "search": "/search/{kw}-------------.html",
+          "detail": "/video/{id}.html",
+          "play": "/play/{id}-{sid}-{nid}.html",
+          "type": "/type/{tid}.html",
+          "typePage": "/type/{tid}-{page}.html",
+          "detailKey": "/video/",
+          "typeKey": "/type/",
+          "player": "/kkjplay/index.php?vid={vid}"
+        }
+      },
+      "selfBuilt": true,
+      "updateMode": "auto"
+    },
+    {
+      "key": "guangsu",
+      "name": "光速资源",
+      "type": 0,
+      "api": "https://api.guangsuapi.com",
+      "adapter": "maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "api": "https://api.guangsuapi.com/api.php/provide/vod/"
+      },
+      "selfBuilt": true,
+      "updateMode": "auto",
+      "stale": true
+    },
+    {
+      "key": "mutedm",
+      "name": "MuteFun动漫",
+      "type": 0,
+      "api": "https://www.mutedm.com",
+      "adapter": "mutedm",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "index": "",
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "auto"
+    },
+    {
+      "key": "lzizy",
+      "name": "量子资源",
+      "type": 0,
+      "api": "https://lzizy.net",
+      "adapter": "maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "api": "https://lzizy.net/api.php/provide/vod/",
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "auto"
+    },
+    {
+      "key": "mxdm",
+      "name": "MX动漫",
+      "type": 0,
+      "api": "https://www.880nnn.com",
+      "adapter": "mxdm",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "base": "https://www.dcc3.com",
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "auto"
+    },
+    {
+      "key": "bpz",
+      "name": "搜剧AI",
+      "type": 0,
+      "api": "https://baipiaozhe.ai",
+      "adapter": "bpz",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "auto"
+    },
+    {
+      "key": "dp30",
+      "name": "懂片帝30",
+      "type": 0,
+      "api": "https://dongpian30.com",
+      "adapter": "dp30",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "auto"
+    },
+    {
+      "key": "555dy",
+      "name": "555电影",
+      "type": 0,
+      "api": "https://555dr.vip",
+      "adapter": "maccmsps",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {},
+      "selfBuilt": true,
+      "updateMode": "local"
+    },
+    {
+      "key": "guaziys",
+      "name": "瓜子影视",
+      "type": 0,
+      "api": "https://www.guaziys.net",
+      "adapter": "guaziys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "base": "https://www.guaziys.net",
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "local"
+    },
+    {
+      "key": "zhuiying",
+      "name": "追影",
+      "type": 0,
+      "api": "https://zhuiying3.cc",
+      "adapter": "zhuiying",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "base": "https://zhuiying3.cc",
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "local"
+    },
+    {
+      "key": "duoduo",
+      "name": "多多影视",
+      "type": 0,
+      "api": "https://323433ssdfd.top",
+      "adapter": "duoduo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "base": "https://323433ssdfd.top",
+        "group": "video"
+      },
+      "selfBuilt": true,
+      "updateMode": "local"
+    }
+  ]
+}
