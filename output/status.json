@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T07:22:56Z",
-  "repo": "",
+  "updated_at": "2026-12-19T07:23:47Z",
+  "repo": "oiybu/tvbox-ysc-config",
   "category": "video",
   "total": 12,
   "auto": 8,
@@ -67,8 +67,8 @@
       "name": "懂片帝30",
       "group": "auto",
       "url": "https://dongpian30.com",
-      "status": "ok",
-      "stale": false
+      "status": "fallback",
+      "stale": true
     },
     {
       "key": "555dy",

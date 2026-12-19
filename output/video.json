@@ -1,6 +1,6 @@
 {
   "name": "video",
-  "generated": "2026-12-19T07:22:56Z",
+  "generated": "2026-12-19T07:23:47Z",
   "count": 12,
   "sites": [
     {
@@ -133,7 +133,8 @@
         "group": "video"
       },
       "selfBuilt": true,
-      "updateMode": "auto"
+      "updateMode": "auto",
+      "stale": true
     },
     {
       "key": "555dy",
