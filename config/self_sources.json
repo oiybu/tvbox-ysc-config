@@ -2681,7 +2681,7 @@
       "kind": "video",
       "name": "嘀嗒影视",
       "adapter": "websniff",
-      "origin": "https://www.didahd.xyz",
+      "origin": "https://www.noxmojjaqhx.click",
       "enabled": true,
       "weight": 12,
       "ext": {
@@ -3535,7 +3535,7 @@
       "kind": "video",
       "name": "嘀嗒影视",
       "adapter": "animeko",
-      "origin": "https://www.didahd.xyz",
+      "origin": "https://www.noxmojjaqhx.click",
       "enabled": true,
       "weight": 30,
       "ext": {
@@ -3547,9 +3547,9 @@
           "arguments": {
             "name": "嘀嗒影视",
             "description": "",
-            "iconUrl": "https://www.didahd.xyz/template/mytheme/statics/img/favicon.ico",
+            "iconUrl": "https://www.noxmojjaqhx.click/template/mytheme/statics/img/favicon.ico",
             "searchConfig": {
-              "searchUrl": "https://www.didahd.xyz/search/-------------.html?wd={keyword}&submit=",
+              "searchUrl": "https://www.noxmojjaqhx.click/search/-------------.html?wd={keyword}&submit=",
               "searchUseOnlyFirstWord": true,
               "subjectFormatId": "a",
               "selectorSubjectFormatA": {
@@ -5984,10 +5984,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560057,
-      "lastFail": 1797821526409,
+      "lastFail": 1797864630957,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 media_mx737xmunjo009",
       "self": true
     },
@@ -6060,10 +6060,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560250,
-      "lastFail": 1797821524294,
+      "lastFail": 1797864630995,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 6,
+      "failCount": 7,
       "note": "收编自 media_mx7bm6nakw8ey6",
       "self": true
     },
@@ -6098,10 +6098,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560470,
-      "lastFail": 1797821526768,
+      "lastFail": 1797864634143,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 media_mx7cqjmn3dc0ze",
       "self": true
     },
@@ -6136,10 +6136,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560731,
-      "lastFail": 1797821524076,
+      "lastFail": 1797864630823,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 media_mx7euevg341i",
       "self": true
     },
@@ -6433,10 +6433,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797666891117,
-      "lastFail": 1797821539955,
+      "lastFail": 1797864646765,
       "lastCode": "unreachable",
       "okCount": 1,
-      "failCount": 10,
+      "failCount": 11,
       "note": "收编自 bs_5f4bf8ca",
       "self": true
     },
@@ -6455,10 +6455,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359568040,
-      "lastFail": 1797821534406,
+      "lastFail": 1797864641366,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 bs_2ba95e66",
       "self": true
     },
@@ -6477,10 +6477,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359568314,
-      "lastFail": 1797821534011,
+      "lastFail": 1797864640863,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 bs_547338ae",
       "self": true
     },
@@ -6540,10 +6540,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359569177,
-      "lastFail": 1797821530863,
+      "lastFail": 1797864637256,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 bs_28ad5e9b",
       "self": true
     },
@@ -6562,10 +6562,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359569759,
-      "lastFail": 1797821535799,
+      "lastFail": 1797864642001,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 bs_238cbe81",
       "self": true
     },
@@ -7094,16 +7094,19 @@
       "name": "嘀嗒影视",
       "kind": "video",
       "adapter": "websniff",
-      "base": "https://www.didahd.xyz",
+      "base": "https://www.noxmojjaqhx.click",
       "domains": [
+        "www.noxmojjaqhx.click",
         "www.didahd.xyz"
       ],
-      "mirrors": [],
+      "mirrors": [
+        "https://www.didahd.xyz"
+      ],
       "firstSeen": 1797346539465,
-      "lastOk": 1797359578316,
+      "lastOk": 1797864638580,
       "lastFail": 1797667106598,
-      "lastCode": "unreachable",
-      "okCount": 4,
+      "lastCode": "ok",
+      "okCount": 5,
       "failCount": 3,
       "note": "收编自 web-fa82efa8",
       "self": true
@@ -7253,10 +7256,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359579213,
-      "lastFail": 1797821532013,
+      "lastFail": 1797864638426,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 web-2ad18a08",
       "self": true
     },
@@ -7291,10 +7294,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359579776,
-      "lastFail": 1797821532066,
+      "lastFail": 1797864638438,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 5,
+      "failCount": 6,
       "note": "收编自 web-45a6a211",
       "self": true
     },
@@ -7647,16 +7650,19 @@
       "name": "嘀嗒影视",
       "kind": "video",
       "adapter": "animeko",
-      "base": "https://www.didahd.xyz",
+      "base": "https://www.noxmojjaqhx.click",
       "domains": [
+        "www.noxmojjaqhx.click",
         "www.didahd.xyz"
       ],
-      "mirrors": [],
+      "mirrors": [
+        "https://www.didahd.xyz"
+      ],
       "firstSeen": 1797346539465,
-      "lastOk": 0,
+      "lastOk": 1797864639844,
       "lastFail": 1797667108354,
-      "lastCode": "unreachable",
-      "okCount": 0,
+      "lastCode": "ok",
+      "okCount": 1,
       "failCount": 2,
       "note": "收编自 animeko-dida-yingshi",
       "self": true
@@ -7846,10 +7852,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359584192,
-      "lastFail": 1797821545402,
+      "lastFail": 1797864652008,
       "lastCode": "unreachable",
       "okCount": 4,
-      "failCount": 7,
+      "failCount": 8,
       "note": "收编自 animeko-rebo-zhijia",
       "self": true
     },
@@ -8517,5 +8523,5 @@
       "self": true
     }
   },
-  "updated_at": "2026-12-21T02:52:25Z"
+  "updated_at": "2026-12-21T14:50:52Z"
 }
