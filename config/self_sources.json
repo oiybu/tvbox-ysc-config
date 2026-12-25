@@ -5729,7 +5729,7 @@
       "kind": "video",
       "name": "搜剧AI",
       "adapter": "bpz",
-      "origin": "https://baipiaozhe.ai",
+      "origin": "https://souju.ai",
       "enabled": true,
       "weight": 95,
       "ext": {
@@ -5984,10 +5984,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560057,
-      "lastFail": 1798123609115,
+      "lastFail": 1798166869175,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 media_mx737xmunjo009",
       "self": true
     },
@@ -6060,10 +6060,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560250,
-      "lastFail": 1798123608963,
+      "lastFail": 1798166869289,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 13,
+      "failCount": 14,
       "note": "收编自 media_mx7bm6nakw8ey6",
       "self": true
     },
@@ -6098,10 +6098,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560470,
-      "lastFail": 1798123608873,
+      "lastFail": 1798166869220,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 media_mx7cqjmn3dc0ze",
       "self": true
     },
@@ -6136,10 +6136,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560731,
-      "lastFail": 1798123608659,
+      "lastFail": 1798166868998,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 media_mx7euevg341i",
       "self": true
     },
@@ -6392,10 +6392,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359566452,
-      "lastFail": 1797994021197,
+      "lastFail": 1798166881571,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 1,
+      "failCount": 2,
       "note": "收编自 bs_10552bc5",
       "self": true
     },
@@ -6411,10 +6411,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359566738,
-      "lastFail": 1797994015109,
+      "lastFail": 1798166875520,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 1,
+      "failCount": 2,
       "note": "收编自 bs_696862ca",
       "self": true
     },
@@ -6433,10 +6433,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797666891117,
-      "lastFail": 1798123624438,
+      "lastFail": 1798166882915,
       "lastCode": "unreachable",
       "okCount": 1,
-      "failCount": 17,
+      "failCount": 18,
       "note": "收编自 bs_5f4bf8ca",
       "self": true
     },
@@ -6455,10 +6455,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359568040,
-      "lastFail": 1798123619279,
+      "lastFail": 1798166878225,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 bs_2ba95e66",
       "self": true
     },
@@ -6477,10 +6477,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359568314,
-      "lastFail": 1798123618109,
+      "lastFail": 1798166878357,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 bs_547338ae",
       "self": true
     },
@@ -6540,10 +6540,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359569177,
-      "lastFail": 1798123614581,
+      "lastFail": 1798166874297,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 bs_28ad5e9b",
       "self": true
     },
@@ -6562,10 +6562,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359569759,
-      "lastFail": 1798123620080,
+      "lastFail": 1798166878969,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 bs_238cbe81",
       "self": true
     },
@@ -7256,10 +7256,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359579213,
-      "lastFail": 1798123615490,
+      "lastFail": 1798166876416,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 web-2ad18a08",
       "self": true
     },
@@ -7294,10 +7294,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359579776,
-      "lastFail": 1798123615552,
+      "lastFail": 1798166876428,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 12,
+      "failCount": 13,
       "note": "收编自 web-45a6a211",
       "self": true
     },
@@ -8455,17 +8455,18 @@
       "name": "搜剧AI",
       "kind": "video",
       "adapter": "bpz",
-      "base": "https://baipiaozhe.ai",
+      "base": "https://souju.ai",
       "domains": [
+        "souju.ai",
         "baipiaozhe.ai"
       ],
       "mirrors": [
-        "https://souju.ai"
+        "https://baipiaozhe.ai"
       ],
       "lastCode": "ok",
-      "lastOk": 1797666876244,
+      "lastOk": 1798166868036,
       "lastFail": 0,
-      "okCount": 0,
+      "okCount": 1,
       "failCount": 0,
       "note": "React SPA + 自有签名 API；实际域名由 /v1/sites/home-route/preview 动态下发（如 bpz4.top）。游客每天 90 万 token，只做配额监控 + 手动刷新，不做自动循环建号。高清/官方线路排在前面，普通/第三方线路合并列在后面。",
       "self": true
@@ -8525,5 +8526,5 @@
       "self": true
     }
   },
-  "updated_at": "2026-12-24T14:47:04Z"
+  "updated_at": "2026-12-25T02:48:02Z"
 }

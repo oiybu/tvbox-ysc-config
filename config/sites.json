@@ -16,7 +16,8 @@
         "keyword": "峡谷",
         "expect": "峡谷"
       },
-      "lastGood": "https://www.4kcz.com"
+      "lastGood": "https://www.4kcz.com",
+      "updateMode": "auto"
     },
     {
       "key": "kankanji",
@@ -44,7 +45,8 @@
           "player": "/kkjplay/index.php?vid={vid}"
         }
       },
-      "note": "播放器地址是密文，取流靠 WebView2 嗅探（Windows）"
+      "note": "播放器地址是密文，取流靠 WebView2 嗅探（Windows）",
+      "updateMode": "auto"
     },
     {
       "key": "guangsu",
@@ -61,7 +63,8 @@
       "ext": {
         "api": "https://api.guangsuapi.com/api.php/provide/vod/"
       },
-      "note": "苹果CMS V10 采集接口；选集给的是 v.gsuus.com/play/xxx 播放页，取流靠拼 /index.m3u8"
+      "note": "苹果CMS V10 采集接口；选集给的是 v.gsuus.com/play/xxx 播放页，取流靠拼 /index.m3u8",
+      "updateMode": "auto"
     },
     {
       "key": "mutedm",
@@ -79,7 +82,8 @@
         "index": "",
         "group": "video"
       },
-      "note": "站点 /search 有 5 位图片验证码，搜索靠 tools/mutedm_index.py 生成的离线索引；播放页里 MXPRO_DPLAYER_CONFIG.source 是 mp4 直链"
+      "note": "站点 /search 有 5 位图片验证码，搜索靠 tools/mutedm_index.py 生成的离线索引；播放页里 MXPRO_DPLAYER_CONFIG.source 是 mp4 直链",
+      "updateMode": "auto"
     },
     {
       "key": "lzizy",
@@ -97,7 +101,8 @@
         "api": "https://lzizy.net/api.php/provide/vod/",
         "group": "video"
       },
-      "note": "苹果CMS V10 采集接口；选集给的是 vip1.lz-cdn5.com/share/xxx 分享页，真流在页面 var main 里（已让 maccms 适配器从页面抠 m3u8）"
+      "note": "苹果CMS V10 采集接口；选集给的是 vip1.lz-cdn5.com/share/xxx 分享页，真流在页面 var main 里（已让 maccms 适配器从页面抠 m3u8）",
+      "updateMode": "auto"
     },
     {
       "key": "mxdm",
@@ -115,7 +120,8 @@
         "base": "https://www.dcc3.com",
         "group": "video"
       },
-      "note": "非苹果CMS模板：搜索 /search/?wd=、详情 /detail/{id}/、播放 /play/{id}-{sid}-{nid}/；播放页 Artplayer 的 url 就是 m3u8"
+      "note": "非苹果CMS模板：搜索 /search/?wd=、详情 /detail/{id}/、播放 /play/{id}-{sid}-{nid}/；播放页 Artplayer 的 url 就是 m3u8",
+      "updateMode": "auto"
     },
     {
       "key": "bpz",
@@ -130,11 +136,12 @@
         "keyword": "",
         "expect": "<div id=\"root\">"
       },
-      "lastGood": "https://baipiaozhe.ai",
+      "lastGood": "https://souju.ai",
       "ext": {
         "group": "video"
       },
-      "note": "React SPA + 自有签名 API；实际域名由 /v1/sites/home-route/preview 动态下发（如 bpz4.top）。游客每天 90 万 token，只做配额监控 + 手动刷新，不做自动循环建号。高清/官方线路排在前面，普通/第三方线路合并列在后面。"
+      "note": "React SPA + 自有签名 API；实际域名由 /v1/sites/home-route/preview 动态下发（如 bpz4.top）。游客每天 90 万 token，只做配额监控 + 手动刷新，不做自动循环建号。高清/官方线路排在前面，普通/第三方线路合并列在后面。",
+      "updateMode": "auto"
     },
     {
       "key": "dp30",
@@ -151,7 +158,8 @@
       "ext": {
         "group": "video"
       },
-      "note": "懂片帝 AI（dongpian30）；Vite+React SPA + x-ai-movie 签名接口，匿名游客额度实测 50 万 token（每日 0 点重置），官方线路解析一次约 6 万 token。旧 dongpian29 源已停止搜索（接口无结果），由本条替代。"
+      "note": "懂片帝 AI（dongpian30）；Vite+React SPA + x-ai-movie 签名接口，匿名游客额度实测 50 万 token（每日 0 点重置），官方线路解析一次约 6 万 token。旧 dongpian29 源已停止搜索（接口无结果），由本条替代。",
+      "updateMode": "auto"
     }
   ],
   "local": [
@@ -169,7 +177,8 @@
         "keyword": "峡谷",
         "expect": "峡谷"
       },
-      "lastGood": "https://555dr.vip"
+      "lastGood": "https://555dr.vip",
+      "updateMode": "local"
     },
     {
       "key": "guaziys",
@@ -187,7 +196,8 @@
         "base": "https://www.guaziys.net",
         "group": "video"
       },
-      "note": "MacCMS V10 + mizhiady 模板；HTML 搜索页会弹系统安全验证，搜索改走 /index.php/ajax/suggest（JSON 联想接口，不验码）；详情 /index.php/vod/detail/id/{id}.html，播放 player_aaaa 直接给 m3u8。站点在 Cloudflare 后面且响应偏慢，放 local 组，只在家庭网络探活。"
+      "note": "MacCMS V10 + mizhiady 模板；HTML 搜索页会弹系统安全验证，搜索改走 /index.php/ajax/suggest（JSON 联想接口，不验码）；详情 /index.php/vod/detail/id/{id}.html，播放 player_aaaa 直接给 m3u8。站点在 Cloudflare 后面且响应偏慢，放 local 组，只在家庭网络探活。",
+      "updateMode": "local"
     },
     {
       "key": "zhuiying",
@@ -205,7 +215,8 @@
         "base": "https://zhuiying3.cc",
         "group": "video"
       },
-      "note": "追影定制 MacCMS 站：搜索 /vod/search/wd/{kw}.html，详情 /video/{token}.html，线路在 #sourceTabs、选集在 #epListWrapper。播放页首次 403 滑块，从 huadong_*.js 取 key/value 算 MD5 换 Cookie；XG 线是 direct m3u8，其余线路 sourceType=nby，需 POST /player_api.php 解出 jmurl。放 local 组。"
+      "note": "追影定制 MacCMS 站：搜索 /vod/search/wd/{kw}.html，详情 /video/{token}.html，线路在 #sourceTabs、选集在 #epListWrapper。播放页首次 403 滑块，从 huadong_*.js 取 key/value 算 MD5 换 Cookie；XG 线是 direct m3u8，其余线路 sourceType=nby，需 POST /player_api.php 解出 jmurl。放 local 组。",
+      "updateMode": "local"
     },
     {
       "key": "duoduo",
@@ -223,8 +234,8 @@
         "base": "https://323433ssdfd.top",
         "group": "video"
       },
-      "note": "多多影视 Vue SPA：内容全在 /api.php/web/* JSON 接口，普通接口需 web-sign 与 X-Client 两个静态头。搜索 /api.php/web/search/index，详情 /api.php/web/vod/get_detail?vod_id=，分类 /api.php/web/filter/vod。详情 vod_play_url 的 token 需 POST /api.php/web/decode/url 换真实 m3u8，请求是 protobuf，sign=SHA256(finger&id&nonce&sk&time&v)，已在 Dart 内复现。BBA 线可播，CO4K 线返回 PLATFORM_NOT_ALLOWED。放 local 组。"
+      "note": "多多影视 Vue SPA：内容全在 /api.php/web/* JSON 接口，普通接口需 web-sign 与 X-Client 两个静态头。搜索 /api.php/web/search/index，详情 /api.php/web/vod/get_detail?vod_id=，分类 /api.php/web/filter/vod。详情 vod_play_url 的 token 需 POST /api.php/web/decode/url 换真实 m3u8，请求是 protobuf，sign=SHA256(finger&id&nonce&sk&time&v)，已在 Dart 内复现。BBA 线可播，CO4K 线返回 PLATFORM_NOT_ALLOWED。放 local 组。",
+      "updateMode": "local"
     }
   ]
 }
-
