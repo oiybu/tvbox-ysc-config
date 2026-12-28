@@ -1,7 +1,7 @@
 {
   "name": "video",
-  "generated": "2026-12-27T14:31:04Z",
-  "count": 110,
+  "generated": "2026-12-28T01:11:11Z",
+  "count": 109,
   "warningText": "本仓库仅用于学习、研究与技术交流，所有源地址均来自互联网公开信息，不存储、制作或传播任何音视频内容，不提供下载或破解服务；相关内容版权归原网站及权利人所有。使用者应遵守当地法律法规，不得用于商业或违法用途，因使用本仓库产生的责任由使用者自行承担。如权利人认为内容侵犯权益，请通过仓库 Issues 联系，核实后及时移除。",
   "sites": [
     {
@@ -108,36 +108,6 @@
       "weight": 30,
       "ext": {
         "key": "self:code-tsukimi"
-      },
-      "headers": {},
-      "selfBuilt": true,
-      "searchable": 0
-    },
-    {
-      "id": "code-magnet-seedhub",
-      "kind": "video",
-      "name": "SeedHub 磁力",
-      "adapter": "magnet",
-      "origin": "https://www.seedhub.cc",
-      "enabled": false,
-      "weight": 30,
-      "ext": {
-        "magnet": {
-          "version": 1,
-          "base": "https://www.seedhub.cc",
-          "searchPath": "/s/{kw}/",
-          "detailPath": "/movies/{id}/",
-          "itemSelector": "div.cover a.image",
-          "itemTitleSelector": "",
-          "itemCoverSelector": "img",
-          "itemLinkAttr": "href",
-          "idRegex": "/movies/([A-Za-z0-9_-]+)/",
-          "detailTitleSelector": "h1",
-          "cfMode": "cookie",
-          "charset": "auto",
-          "timeoutSec": 12
-        },
-        "key": "self:code-magnet-seedhub"
       },
       "headers": {},
       "selfBuilt": true,
@@ -1165,7 +1135,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-76461aea",
@@ -4376,7 +4347,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-lzizy",
