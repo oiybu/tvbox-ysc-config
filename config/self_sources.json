@@ -2,7 +2,7 @@
   "_comment": "自有源清单：我的源（收编 + 自建）。build.py 自动探活并回写域名，不改规则本身；cookies 不进仓库。",
   "version": 1,
   "generated_at": "2026-12-19T00:00:00Z",
-  "count": 142,
+  "count": 141,
   "sources": [
     {
       "id": "code-kyj1",
@@ -87,33 +87,6 @@
       "enabled": false,
       "weight": 30,
       "ext": {},
-      "headers": {}
-    },
-    {
-      "id": "code-magnet-seedhub",
-      "kind": "video",
-      "name": "SeedHub 磁力",
-      "adapter": "magnet",
-      "origin": "https://www.seedhub.cc",
-      "enabled": false,
-      "weight": 30,
-      "ext": {
-        "magnet": {
-          "version": 1,
-          "base": "https://www.seedhub.cc",
-          "searchPath": "/s/{kw}/",
-          "detailPath": "/movies/{id}/",
-          "itemSelector": "div.cover a.image",
-          "itemTitleSelector": "",
-          "itemCoverSelector": "img",
-          "itemLinkAttr": "href",
-          "idRegex": "/movies/([A-Za-z0-9_-]+)/",
-          "detailTitleSelector": "h1",
-          "cfMode": "cookie",
-          "charset": "auto",
-          "timeoutSec": 12
-        }
-      },
       "headers": {}
     },
     {
@@ -5915,23 +5888,6 @@
       "okCount": 0,
       "failCount": 0,
       "note": "收编自 code-tsukimi",
-      "self": true
-    },
-    "code-magnet-seedhub": {
-      "id": "code-magnet-seedhub",
-      "name": "SeedHub 磁力",
-      "kind": "video",
-      "adapter": "magnet",
-      "base": "https://www.seedhub.cc",
-      "domains": [],
-      "mirrors": [],
-      "firstSeen": 0,
-      "lastOk": 0,
-      "lastFail": 0,
-      "lastCode": "",
-      "okCount": 0,
-      "failCount": 0,
-      "note": "收编自 code-magnet-seedhub",
       "self": true
     },
     "self-media_mx5i2q5o7ba7ac": {
