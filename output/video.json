@@ -1,7 +1,7 @@
 {
   "name": "video",
-  "generated": "2026-12-29T04:00:45Z",
-  "count": 109,
+  "generated": "2026-12-29T07:07:38Z",
+  "count": 115,
   "warningText": "本仓库仅用于学习、研究与技术交流，所有源地址均来自互联网公开信息，不存储、制作或传播任何音视频内容，不提供下载或破解服务；相关内容版权归原网站及权利人所有。使用者应遵守当地法律法规，不得用于商业或违法用途，因使用本仓库产生的责任由使用者自行承担。如权利人认为内容侵犯权益，请通过仓库 Issues 联系，核实后及时移除。",
   "sites": [
     {
@@ -1159,7 +1159,7 @@
       "kind": "video",
       "name": "嘀嗒影视",
       "adapter": "websniff",
-      "origin": "https://www.noxmojjaqhx.click",
+      "origin": "https://www.didahd.xyz",
       "enabled": true,
       "weight": 12,
       "ext": {
@@ -1271,7 +1271,8 @@
       },
       "headers": {},
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-1b493297",
@@ -2091,7 +2092,7 @@
       "kind": "video",
       "name": "嘀嗒影视",
       "adapter": "animeko",
-      "origin": "https://www.noxmojjaqhx.click",
+      "origin": "https://www.didahd.xyz",
       "enabled": true,
       "weight": 30,
       "ext": {
@@ -2103,9 +2104,9 @@
           "arguments": {
             "name": "嘀嗒影视",
             "description": "",
-            "iconUrl": "https://www.noxmojjaqhx.click/template/mytheme/statics/img/favicon.ico",
+            "iconUrl": "https://www.didahd.xyz/template/mytheme/statics/img/favicon.ico",
             "searchConfig": {
-              "searchUrl": "https://www.noxmojjaqhx.click/search/-------------.html?wd={keyword}&submit=",
+              "searchUrl": "https://www.didahd.xyz/search/-------------.html?wd={keyword}&submit=",
               "searchUseOnlyFirstWord": true,
               "subjectFormatId": "a",
               "selectorSubjectFormatA": {
@@ -2548,7 +2549,7 @@
       "kind": "video",
       "name": "樱花动漫",
       "adapter": "animeko",
-      "origin": "https://www.yinhuadm.cc",
+      "origin": "https://www.yinhuadm.net",
       "enabled": true,
       "weight": 76,
       "ext": {
@@ -2562,7 +2563,7 @@
             "description": "",
             "iconUrl": "https://cdn.l-il.cn/ajax/lucky/mxpro/images/favicon.png",
             "searchConfig": {
-              "searchUrl": "https://www.yinhuadm.cc/vch/{keyword}.html",
+              "searchUrl": "https://www.yinhuadm.net/vch/{keyword}.html",
               "searchUseOnlyFirstWord": true,
               "searchRemoveSpecial": true,
               "rawBaseUrl": "",
@@ -4381,8 +4382,7 @@
       "headers": {},
       "updateMode": "auto",
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "self-dp30",
@@ -4435,6 +4435,195 @@
       },
       "headers": {},
       "updateMode": "local",
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-kanxihe",
+      "kind": "video",
+      "name": "看戏盒",
+      "adapter": "rule",
+      "origin": "https://www.kanxihe.com",
+      "enabled": true,
+      "weight": 70,
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
+      "ext": {
+        "key": "self:kanxihe",
+        "mode": "html",
+        "search": {
+          "url": "/search/-------------.html?wd=@keyword&submit=",
+          "list": "ul.stui-vodlist li",
+          "source": "a.stui-vodlist__thumb@href",
+          "name": "a.stui-vodlist__thumb@title",
+          "cover": "a.stui-vodlist__thumb@data-original"
+        },
+        "home": {
+          "list": "ul.stui-vodlist li",
+          "source": "a.stui-vodlist__thumb@href",
+          "name": "a.stui-vodlist__thumb@title",
+          "cover": "a.stui-vodlist__thumb@data-original"
+        },
+        "categories": [
+          {
+            "name": "电影",
+            "url": "/list/1.html"
+          },
+          {
+            "name": "电视剧",
+            "url": "/list/2.html"
+          },
+          {
+            "name": "综艺",
+            "url": "/list/3.html"
+          },
+          {
+            "name": "动漫",
+            "url": "/list/4.html"
+          }
+        ],
+        "detail": {
+          "url": "@source",
+          "title": "h1.title@text",
+          "cover": ".stui-content__thumb img@data-original",
+          "intro": ".desc.detail@text",
+          "roadWrap": ".stui-vodlist__head",
+          "roadName": "h4@text",
+          "episodes": "ul.stui-content__playlist li a",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {}
+      },
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-yingxiangxingqiu",
+      "kind": "video",
+      "name": "映像星球",
+      "adapter": "rule",
+      "origin": "https://www.yxxq65.cc",
+      "enabled": true,
+      "weight": 75,
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
+      "ext": {
+        "key": "self:yingxiangxingqiu",
+        "mode": "html",
+        "search": {
+          "url": "/search?wd=@keyword",
+          "list": "a.module-poster-item",
+          "source": "@href",
+          "name": "@title",
+          "cover": ".module-item-pic img@src"
+        },
+        "home": {
+          "list": "a.module-poster-item",
+          "source": "@href",
+          "name": "@title",
+          "cover": ".module-item-pic img@src"
+        },
+        "detail": {
+          "url": "@source",
+          "title": "h1@text",
+          "cover": ".module-item-pic img@src",
+          "intro": ".module-info-introduction-content@text",
+          "roadWrap": ".module-play-list",
+          "roadTabs": ".module-tab-item span@text",
+          "episodes": "a.module-play-list-link",
+          "episodeUrl": "@href",
+          "episodeName": "span@text|@text"
+        },
+        "play": {}
+      },
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-hmgdm",
+      "kind": "video",
+      "name": "哈密瓜动漫",
+      "adapter": "rule",
+      "origin": "https://hmgdm.com",
+      "enabled": true,
+      "weight": 65,
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
+      "ext": {
+        "key": "self:hmgdm",
+        "mode": "html",
+        "tags": [
+          "anime"
+        ],
+        "search": {
+          "url": "/search?kw=@keyword",
+          "list": "a.video",
+          "source": "@href",
+          "name": "img@alt|@text",
+          "cover": ".img-box@data"
+        },
+        "detail": {
+          "url": "@source",
+          "title": "h1@text",
+          "episodes": "a[href^=\"/player/\"]",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {}
+      },
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-miaocy",
+      "kind": "video",
+      "name": "喵次元",
+      "adapter": "maccms",
+      "origin": "https://www.miaocy.cc",
+      "enabled": true,
+      "weight": 60,
+      "headers": {},
+      "ext": {
+        "key": "self:miaocy",
+        "api": "https://www.miaocy.cc/api.php/provide/vod/",
+        "tags": [
+          "anime"
+        ]
+      },
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-znyp",
+      "kind": "video",
+      "name": "宅男片库",
+      "adapter": "maccmsps",
+      "origin": "https://znyp.top",
+      "enabled": true,
+      "weight": 65,
+      "headers": {},
+      "ext": {
+        "key": "self:znyp"
+      },
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-netflixgc",
+      "kind": "video",
+      "name": "奈飞工厂",
+      "adapter": "maccmsps",
+      "origin": "https://www.netflixgc.com",
+      "enabled": true,
+      "weight": 70,
+      "headers": {},
+      "ext": {
+        "key": "self:netflixgc"
+      },
       "selfBuilt": true,
       "searchable": 1
     }

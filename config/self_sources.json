@@ -2654,7 +2654,7 @@
       "kind": "video",
       "name": "嘀嗒影视",
       "adapter": "websniff",
-      "origin": "https://www.noxmojjaqhx.click",
+      "origin": "https://www.didahd.xyz",
       "enabled": true,
       "weight": 12,
       "ext": {
@@ -3508,7 +3508,7 @@
       "kind": "video",
       "name": "嘀嗒影视",
       "adapter": "animeko",
-      "origin": "https://www.noxmojjaqhx.click",
+      "origin": "https://www.didahd.xyz",
       "enabled": true,
       "weight": 30,
       "ext": {
@@ -3520,9 +3520,9 @@
           "arguments": {
             "name": "嘀嗒影视",
             "description": "",
-            "iconUrl": "https://www.noxmojjaqhx.click/template/mytheme/statics/img/favicon.ico",
+            "iconUrl": "https://www.didahd.xyz/template/mytheme/statics/img/favicon.ico",
             "searchConfig": {
-              "searchUrl": "https://www.noxmojjaqhx.click/search/-------------.html?wd={keyword}&submit=",
+              "searchUrl": "https://www.didahd.xyz/search/-------------.html?wd={keyword}&submit=",
               "searchUseOnlyFirstWord": true,
               "subjectFormatId": "a",
               "selectorSubjectFormatA": {
@@ -3953,7 +3953,7 @@
       "kind": "video",
       "name": "樱花动漫",
       "adapter": "animeko",
-      "origin": "https://www.yinhuadm.cc",
+      "origin": "https://www.yinhuadm.net",
       "enabled": true,
       "weight": 76,
       "ext": {
@@ -3967,7 +3967,7 @@
             "description": "",
             "iconUrl": "https://cdn.l-il.cn/ajax/lucky/mxpro/images/favicon.png",
             "searchConfig": {
-              "searchUrl": "https://www.yinhuadm.cc/vch/{keyword}.html",
+              "searchUrl": "https://www.yinhuadm.net/vch/{keyword}.html",
               "searchUseOnlyFirstWord": true,
               "searchRemoveSpecial": true,
               "rawBaseUrl": "",
@@ -6151,10 +6151,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560057,
-      "lastFail": 1798516829389,
+      "lastFail": 1798528041128,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 media_mx737xmunjo009",
       "self": true
     },
@@ -6227,10 +6227,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560250,
-      "lastFail": 1798516829379,
+      "lastFail": 1798528041238,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 23,
+      "failCount": 24,
       "note": "收编自 media_mx7bm6nakw8ey6",
       "self": true
     },
@@ -6265,10 +6265,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560470,
-      "lastFail": 1798516829380,
+      "lastFail": 1798528041219,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 media_mx7cqjmn3dc0ze",
       "self": true
     },
@@ -6303,10 +6303,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359560731,
-      "lastFail": 1798516829126,
+      "lastFail": 1798528040822,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 media_mx7euevg341i",
       "self": true
     },
@@ -6600,10 +6600,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797666891117,
-      "lastFail": 1798516845233,
+      "lastFail": 1798528055739,
       "lastCode": "unreachable",
       "okCount": 1,
-      "failCount": 27,
+      "failCount": 28,
       "note": "收编自 bs_5f4bf8ca",
       "self": true
     },
@@ -6622,10 +6622,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359568040,
-      "lastFail": 1798516838880,
+      "lastFail": 1798528050498,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 bs_2ba95e66",
       "self": true
     },
@@ -6644,10 +6644,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359568314,
-      "lastFail": 1798516839791,
+      "lastFail": 1798528050830,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 bs_547338ae",
       "self": true
     },
@@ -6707,10 +6707,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359569177,
-      "lastFail": 1798516835677,
+      "lastFail": 1798528046523,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 bs_28ad5e9b",
       "self": true
     },
@@ -6729,10 +6729,10 @@
       ],
       "firstSeen": 1797346539465,
       "lastOk": 1797359569759,
-      "lastFail": 1798516840778,
+      "lastFail": 1798528051471,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 bs_238cbe81",
       "self": true
     },
@@ -7261,19 +7261,19 @@
       "name": "嘀嗒影视",
       "kind": "video",
       "adapter": "websniff",
-      "base": "https://www.noxmojjaqhx.click",
+      "base": "https://www.didahd.xyz",
       "domains": [
-        "www.noxmojjaqhx.click",
-        "www.didahd.xyz"
+        "www.didahd.xyz",
+        "www.noxmojjaqhx.click"
       ],
       "mirrors": [
-        "https://www.didahd.xyz"
+        "https://www.noxmojjaqhx.click"
       ],
       "firstSeen": 1797346539465,
-      "lastOk": 1797864638580,
+      "lastOk": 1798528047697,
       "lastFail": 1797667106598,
       "lastCode": "ok",
-      "okCount": 5,
+      "okCount": 6,
       "failCount": 3,
       "note": "收编自 web-fa82efa8",
       "self": true
@@ -7385,10 +7385,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359579099,
-      "lastFail": 0,
-      "lastCode": "ok",
+      "lastFail": 1798528047071,
+      "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 0,
+      "failCount": 1,
       "note": "收编自 web-dce033a9",
       "self": true
     },
@@ -7423,10 +7423,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359579213,
-      "lastFail": 1798516836722,
+      "lastFail": 1798528047398,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 web-2ad18a08",
       "self": true
     },
@@ -7461,10 +7461,10 @@
       "mirrors": [],
       "firstSeen": 1797346539465,
       "lastOk": 1797359579776,
-      "lastFail": 1798516836856,
+      "lastFail": 1798528047686,
       "lastCode": "unreachable",
       "okCount": 5,
-      "failCount": 22,
+      "failCount": 23,
       "note": "收编自 web-45a6a211",
       "self": true
     },
@@ -7817,19 +7817,19 @@
       "name": "嘀嗒影视",
       "kind": "video",
       "adapter": "animeko",
-      "base": "https://www.noxmojjaqhx.click",
+      "base": "https://www.didahd.xyz",
       "domains": [
-        "www.noxmojjaqhx.click",
-        "www.didahd.xyz"
+        "www.didahd.xyz",
+        "www.noxmojjaqhx.click"
       ],
       "mirrors": [
-        "https://www.didahd.xyz"
+        "https://www.noxmojjaqhx.click"
       ],
       "firstSeen": 1797346539465,
-      "lastOk": 1797864639844,
+      "lastOk": 1798528053254,
       "lastFail": 1797667108354,
       "lastCode": "ok",
-      "okCount": 1,
+      "okCount": 2,
       "failCount": 2,
       "note": "收编自 animeko-dida-yingshi",
       "self": true
@@ -7934,19 +7934,21 @@
       "name": "樱花动漫",
       "kind": "video",
       "adapter": "animeko",
-      "base": "https://www.yinhuadm.cc",
+      "base": "https://www.yinhuadm.net",
       "domains": [
+        "www.yinhuadm.net",
         "www.yinhuadm.cc",
         "www.yinhuadm.xyz"
       ],
       "mirrors": [
+        "https://www.yinhuadm.cc",
         "https://www.yinhuadm.xyz"
       ],
       "firstSeen": 1797346539465,
-      "lastOk": 1798381857974,
+      "lastOk": 1798528050501,
       "lastFail": 0,
       "lastCode": "ok",
-      "okCount": 1,
+      "okCount": 2,
       "failCount": 0,
       "note": "收编自 animeko-yinghua-dongman",
       "self": true
@@ -8829,5 +8831,5 @@
       "self": true
     }
   },
-  "updated_at": "2026-12-29T04:00:45Z"
+  "updated_at": "2026-12-29T07:07:38Z"
 }
