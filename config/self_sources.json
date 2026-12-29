@@ -2,7 +2,7 @@
   "_comment": "自有源清单：我的源（收编 + 自建）。build.py 自动探活并回写域名，不改规则本身；cookies 不进仓库。",
   "version": 1,
   "generated_at": "2026-12-19T00:00:00Z",
-  "count": 141,
+  "count": 148,
   "sources": [
     {
       "id": "code-kyj1",
@@ -5758,6 +5758,217 @@
       },
       "headers": {},
       "updateMode": "local"
+    },
+    {
+      "id": "self-kanxihe",
+      "kind": "video",
+      "name": "看戏盒",
+      "adapter": "rule",
+      "origin": "https://www.kanxihe.com",
+      "enabled": true,
+      "weight": 70,
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
+      "ext": {
+        "key": "self:kanxihe",
+        "mode": "html",
+        "search": {
+          "url": "/search/-------------.html?wd=@keyword&submit=",
+          "list": "ul.stui-vodlist li",
+          "source": "a.stui-vodlist__thumb@href",
+          "name": "a.stui-vodlist__thumb@title",
+          "cover": "a.stui-vodlist__thumb@data-original"
+        },
+        "home": {
+          "list": "ul.stui-vodlist li",
+          "source": "a.stui-vodlist__thumb@href",
+          "name": "a.stui-vodlist__thumb@title",
+          "cover": "a.stui-vodlist__thumb@data-original"
+        },
+        "categories": [
+          {
+            "name": "电影",
+            "url": "/list/1.html"
+          },
+          {
+            "name": "电视剧",
+            "url": "/list/2.html"
+          },
+          {
+            "name": "综艺",
+            "url": "/list/3.html"
+          },
+          {
+            "name": "动漫",
+            "url": "/list/4.html"
+          }
+        ],
+        "detail": {
+          "url": "@source",
+          "title": "h1.title@text",
+          "cover": ".stui-content__thumb img@data-original",
+          "intro": ".desc.detail@text",
+          "roadWrap": ".stui-vodlist__head",
+          "roadName": "h4@text",
+          "episodes": "ul.stui-content__playlist li a",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {}
+      }
+    },
+    {
+      "id": "self-yingxiangxingqiu",
+      "kind": "video",
+      "name": "映像星球",
+      "adapter": "rule",
+      "origin": "https://www.yxxq65.cc",
+      "enabled": true,
+      "weight": 75,
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
+      "ext": {
+        "key": "self:yingxiangxingqiu",
+        "mode": "html",
+        "search": {
+          "url": "/search?wd=@keyword",
+          "list": "a.module-poster-item",
+          "source": "@href",
+          "name": "@title",
+          "cover": ".module-item-pic img@src"
+        },
+        "home": {
+          "list": "a.module-poster-item",
+          "source": "@href",
+          "name": "@title",
+          "cover": ".module-item-pic img@src"
+        },
+        "detail": {
+          "url": "@source",
+          "title": "h1@text",
+          "cover": ".module-item-pic img@src",
+          "intro": ".module-info-introduction-content@text",
+          "roadWrap": ".module-play-list",
+          "roadTabs": ".module-tab-item span@text",
+          "episodes": "a.module-play-list-link",
+          "episodeUrl": "@href",
+          "episodeName": "span@text|@text"
+        },
+        "play": {}
+      }
+    },
+    {
+      "id": "self-hmgdm",
+      "kind": "video",
+      "name": "哈密瓜动漫",
+      "adapter": "rule",
+      "origin": "https://hmgdm.com",
+      "enabled": true,
+      "weight": 65,
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
+      "ext": {
+        "key": "self:hmgdm",
+        "mode": "html",
+        "tags": [
+          "anime"
+        ],
+        "search": {
+          "url": "/search?kw=@keyword",
+          "list": "a.video",
+          "source": "@href",
+          "name": "img@alt|@text",
+          "cover": ".img-box@data"
+        },
+        "detail": {
+          "url": "@source",
+          "title": "h1@text",
+          "episodes": "a[href^=\"/player/\"]",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {}
+      }
+    },
+    {
+      "id": "self-miaocy",
+      "kind": "video",
+      "name": "喵次元",
+      "adapter": "maccms",
+      "origin": "https://www.miaocy.cc",
+      "enabled": true,
+      "weight": 60,
+      "headers": {},
+      "ext": {
+        "key": "self:miaocy",
+        "api": "https://www.miaocy.cc/api.php/provide/vod/",
+        "tags": [
+          "anime"
+        ]
+      }
+    },
+    {
+      "id": "self-znyp",
+      "kind": "video",
+      "name": "宅男片库",
+      "adapter": "maccmsps",
+      "origin": "https://znyp.top",
+      "enabled": true,
+      "weight": 65,
+      "headers": {},
+      "ext": {
+        "key": "self:znyp"
+      }
+    },
+    {
+      "id": "self-netflixgc",
+      "kind": "video",
+      "name": "奈飞工厂",
+      "adapter": "maccmsps",
+      "origin": "https://www.netflixgc.com",
+      "enabled": true,
+      "weight": 70,
+      "headers": {},
+      "ext": {
+        "key": "self:netflixgc"
+      }
+    },
+    {
+      "id": "self-dashumanhua",
+      "kind": "comic",
+      "name": "大树漫画",
+      "adapter": "rule",
+      "origin": "https://www.dashumanhua.com",
+      "enabled": true,
+      "weight": 60,
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
+      "ext": {
+        "key": "self:dashumanhua",
+        "searchUrl": "https://www.dashumanhua.com/search?types=comic&searhword={{key}}",
+        "ruleSearch": {
+          "bookList": "@css:a[href*=\"/comic/\"]",
+          "name": "@css:img@alt",
+          "bookUrl": "@href",
+          "coverUrl": "@css:img@src"
+        },
+        "ruleBookInfo": {
+          "name": "@css:h1@text"
+        },
+        "ruleToc": {
+          "chapterList": "@css:a[href*=\"read-\"]",
+          "chapterName": "@text",
+          "chapterUrl": "@href"
+        },
+        "ruleContent": {
+          "content": "@css:img[src*=\"taozi.icu\"]@src"
+        },
+        "group": "漫画 书源"
+      }
     }
   ],
   "dossiers": {
@@ -8482,6 +8693,139 @@
       "okCount": 0,
       "failCount": 0,
       "note": "多多影视 Vue SPA：内容全在 /api.php/web/* JSON 接口，普通接口需 web-sign 与 X-Client 两个静态头。搜索 /api.php/web/search/index，详情 /api.php/web/vod/get_detail?vod_id=，分类 /api.php/web/filter/vod。详情 vod_play_url 的 token 需 POST /api.php/web/decode/url 换真实 m3u8，请求是 protobuf，sign=SHA256(finger&id&nonce&sk&time&v)，已在 Dart 内复现。BBA 线可播，CO4K 线返回 PLATFORM_NOT_ALLOWED。放 local 组。",
+      "self": true
+    },
+    "self-kanxihe": {
+      "id": "self-kanxihe",
+      "name": "看戏盒",
+      "kind": "video",
+      "adapter": "rule",
+      "base": "https://www.kanxihe.com",
+      "domains": [
+        "www.kanxihe.com"
+      ],
+      "mirrors": [],
+      "firstSeen": 1798527885247,
+      "lastOk": 1798527885247,
+      "lastFail": 0,
+      "lastCode": "ok",
+      "okCount": 1,
+      "failCount": 0,
+      "note": "星澈2026-12-29按源写法文档自写，多线路全收，待豆包阅映实测",
+      "self": true
+    },
+    "self-yingxiangxingqiu": {
+      "id": "self-yingxiangxingqiu",
+      "name": "映像星球",
+      "kind": "video",
+      "adapter": "rule",
+      "base": "https://www.yxxq65.cc",
+      "domains": [
+        "www.yxxq65.cc"
+      ],
+      "mirrors": [],
+      "firstSeen": 1798527885247,
+      "lastOk": 1798527885247,
+      "lastFail": 0,
+      "lastCode": "ok",
+      "okCount": 1,
+      "failCount": 0,
+      "note": "星澈2026-12-29按源写法文档自写，多线路全收，待豆包阅映实测",
+      "self": true
+    },
+    "self-hmgdm": {
+      "id": "self-hmgdm",
+      "name": "哈密瓜动漫",
+      "kind": "video",
+      "adapter": "rule",
+      "base": "https://hmgdm.com",
+      "domains": [
+        "hmgdm.com"
+      ],
+      "mirrors": [],
+      "firstSeen": 1798527885247,
+      "lastOk": 1798527885247,
+      "lastFail": 0,
+      "lastCode": "ok",
+      "okCount": 1,
+      "failCount": 0,
+      "note": "星澈2026-12-29按源写法文档自写，多线路全收，待豆包阅映实测",
+      "self": true
+    },
+    "self-miaocy": {
+      "id": "self-miaocy",
+      "name": "喵次元",
+      "kind": "video",
+      "adapter": "maccms",
+      "base": "https://www.miaocy.cc",
+      "domains": [
+        "www.miaocy.cc"
+      ],
+      "mirrors": [],
+      "firstSeen": 1798527885247,
+      "lastOk": 1798527885247,
+      "lastFail": 0,
+      "lastCode": "ok",
+      "okCount": 1,
+      "failCount": 0,
+      "note": "星澈2026-12-29按源写法文档自写，多线路全收，待豆包阅映实测",
+      "self": true
+    },
+    "self-znyp": {
+      "id": "self-znyp",
+      "name": "宅男片库",
+      "kind": "video",
+      "adapter": "maccmsps",
+      "base": "https://znyp.top",
+      "domains": [
+        "znyp.top"
+      ],
+      "mirrors": [],
+      "firstSeen": 1798527885247,
+      "lastOk": 1798527885247,
+      "lastFail": 0,
+      "lastCode": "ok",
+      "okCount": 1,
+      "failCount": 0,
+      "note": "星澈2026-12-29按源写法文档自写，多线路全收，待豆包阅映实测",
+      "self": true
+    },
+    "self-netflixgc": {
+      "id": "self-netflixgc",
+      "name": "奈飞工厂",
+      "kind": "video",
+      "adapter": "maccmsps",
+      "base": "https://www.netflixgc.com",
+      "domains": [
+        "www.netflixgc.com"
+      ],
+      "mirrors": [],
+      "firstSeen": 1798527885247,
+      "lastOk": 1798527885247,
+      "lastFail": 0,
+      "lastCode": "ok",
+      "okCount": 1,
+      "failCount": 0,
+      "note": "星澈2026-12-29按源写法文档自写，多线路全收，待豆包阅映实测",
+      "self": true
+    },
+    "self-dashumanhua": {
+      "id": "self-dashumanhua",
+      "name": "大树漫画",
+      "kind": "comic",
+      "adapter": "rule",
+      "base": "https://www.dashumanhua.com",
+      "domains": [
+        "www.dashumanhua.com"
+      ],
+      "mirrors": [],
+      "firstSeen": 1798527885247,
+      "lastOk": 1798527885247,
+      "lastFail": 0,
+      "lastCode": "ok",
+      "okCount": 1,
+      "failCount": 0,
+      "note": "星澈2026-12-29按源写法文档自写，多线路全收，待豆包阅映实测",
       "self": true
     }
   },
