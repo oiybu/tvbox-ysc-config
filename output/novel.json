@@ -1,7 +1,7 @@
 {
   "name": "novel",
-  "generated": "2026-12-30T07:28:02Z",
-  "count": 26,
+  "generated": "2026-12-30T12:08:07Z",
+  "count": 27,
   "warningText": "本仓库仅用于学习、研究与技术交流，所有源地址均来自互联网公开信息，不存储、制作或传播任何音视频内容，不提供下载或破解服务；相关内容版权归原网站及权利人所有。使用者应遵守当地法律法规，不得用于商业或违法用途，因使用本仓库产生的责任由使用者自行承担。如权利人认为内容侵犯权益，请通过仓库 Issues 联系，核实后及时移除。",
   "sources": [
     {
@@ -252,8 +252,7 @@
         "User-Agent": "Mozilla/5.0 (Linux; Android 8.1.0; JKM-AL00b Build/HUAWEIJKM-AL00b; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/66.0.3359.126 MQQBrowser/6.2 TBS/044807 Mobile Safari/537.36"
       },
       "selfBuilt": true,
-      "searchable": 1,
-      "stale": true
+      "searchable": 1
     },
     {
       "id": "self-bs_3795fbb7",
@@ -522,7 +521,8 @@
         "User-Agent": "Mozilla/5.0 (Linux; Android 9) Mobile Safari/537.36"
       },
       "selfBuilt": true,
-      "searchable": 1
+      "searchable": 1,
+      "stale": true
     },
     {
       "id": "self-bs_5f4bf8ca",
@@ -1418,6 +1418,41 @@
         "key": "self:self-bs_6db5c5ba"
       },
       "headers": {},
+      "selfBuilt": true,
+      "searchable": 1
+    },
+    {
+      "id": "self-feiku",
+      "kind": "novel",
+      "name": "飞库文学网",
+      "adapter": "rule",
+      "origin": "https://feiku6.com",
+      "enabled": true,
+      "weight": 60,
+      "ext": {
+        "key": "self:feiku",
+        "searchUrl": "https://feiku6.com/searchBook.html?keyword={{key}}",
+        "ruleSearch": {
+          "bookList": "@css:a[href*=\"/book/s3-\"]",
+          "name": "@text",
+          "bookUrl": "@href"
+        },
+        "ruleBookInfo": {
+          "name": "@css:h1.mb15@text"
+        },
+        "ruleToc": {
+          "chapterList": "@js:var h=String(result);var m=h.match(/\\/files\\/book\\/scripts\\/(s3-[^\\/\"]+)\\/catalog\\.js/);var slug=m?m[1]:'';var url='https://feiku6.com/files/book/scripts/'+slug+'/catalog.js';var txt=java.ajax(url);var jm=txt.match(/var\\s+chapterList\\s*=\\s*(\\{[\\s\\S]*\\})\\s*;?\\s*$/);var obj=JSON.parse(jm[1]);var out=[];var vols=obj.bookVolumeList||[];for(var i=0;i<vols.length;i++){var chs=vols[i].bookChapterList||[];for(var j=0;j<chs.length;j++){out.push({chapter_name:chs[j].chapter_name,chapter_url:'https://feiku6.com/read/'+slug+'/'+chs[j].id+'.html'});}}JSON.stringify(out);",
+          "chapterName": "$.chapter_name",
+          "chapterUrl": "$.chapter_url"
+        },
+        "ruleContent": {
+          "content": "@css:.read-content@text"
+        },
+        "group": "小说 书源"
+      },
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+      },
       "selfBuilt": true,
       "searchable": 1
     }
