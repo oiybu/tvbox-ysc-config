@@ -1,6 +1,6 @@
 {
   "name": "video",
-  "generated": "2026-12-30T02:48:58Z",
+  "generated": "2026-12-30T05:22:35Z",
   "count": 115,
   "warningText": "本仓库仅用于学习、研究与技术交流，所有源地址均来自互联网公开信息，不存储、制作或传播任何音视频内容，不提供下载或破解服务；相关内容版权归原网站及权利人所有。使用者应遵守当地法律法规，不得用于商业或违法用途，因使用本仓库产生的责任由使用者自行承担。如权利人认为内容侵犯权益，请通过仓库 Issues 联系，核实后及时移除。",
   "sites": [
@@ -4517,13 +4517,13 @@
           "list": "a.module-poster-item",
           "source": "@href",
           "name": "@title",
-          "cover": ".module-item-pic img@src"
+          "cover": ".module-item-pic img@data-original"
         },
         "home": {
           "list": "a.module-poster-item",
           "source": "@href",
           "name": "@title",
-          "cover": ".module-item-pic img@src"
+          "cover": ".module-item-pic img@data-original"
         },
         "detail": {
           "url": "@source",
@@ -4536,7 +4536,8 @@
           "episodeUrl": "@href",
           "episodeName": "span@text|@text"
         },
-        "play": {}
+        "play": {},
+        "render": true
       },
       "selfBuilt": true,
       "searchable": 1
@@ -4562,13 +4563,15 @@
           "url": "/search?kw=@keyword",
           "list": "a.video",
           "source": "@href",
-          "name": "img@alt|@text",
+          "name": ".title p@text",
           "cover": ".img-box@data"
         },
         "detail": {
           "url": "@source",
           "title": "h1@text",
-          "episodes": "a[href^=\"/player/\"]",
+          "roadWrap": "div[data-episode-line]",
+          "roadName": "h3@text",
+          "episodes": "li.episode a",
           "episodeUrl": "@href",
           "episodeName": "@text"
         },
@@ -4581,17 +4584,14 @@
       "id": "self-miaocy",
       "kind": "video",
       "name": "喵次元",
-      "adapter": "maccms",
+      "adapter": "websniff",
       "origin": "https://www.miaocy.cc",
       "enabled": true,
       "weight": 60,
       "headers": {},
       "ext": {
         "key": "self:miaocy",
-        "api": "https://www.miaocy.cc/api.php/provide/vod/",
-        "tags": [
-          "anime"
-        ]
+        "group": "anime"
       },
       "selfBuilt": true,
       "searchable": 1,
@@ -4601,13 +4601,41 @@
       "id": "self-znyp",
       "kind": "video",
       "name": "宅男片库",
-      "adapter": "maccmsps",
+      "adapter": "rule",
       "origin": "https://znyp.top",
       "enabled": true,
       "weight": 65,
-      "headers": {},
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
       "ext": {
-        "key": "self:znyp"
+        "key": "self:znyp",
+        "mode": "html",
+        "render": true,
+        "search": {
+          "url": "/vodsearch/-------------.html?wd=@keyword",
+          "list": "a.ranking-film-card",
+          "source": "@href",
+          "name": "img@alt",
+          "cover": "img@src"
+        },
+        "home": {
+          "list": "a.ranking-film-card",
+          "source": "@href",
+          "name": "img@alt",
+          "cover": "img@src"
+        },
+        "detail": {
+          "url": "@source",
+          "title": "h1@text",
+          "roadTabs": "#psSourceTabs a@text",
+          "episodes": "#psEpList a",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {
+          "iframe": "#psParseFrame"
+        }
       },
       "selfBuilt": true,
       "searchable": 1
@@ -4616,13 +4644,39 @@
       "id": "self-netflixgc",
       "kind": "video",
       "name": "奈飞工厂",
-      "adapter": "maccmsps",
+      "adapter": "rule",
       "origin": "https://www.netflixgc.com",
       "enabled": true,
       "weight": 70,
-      "headers": {},
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
       "ext": {
-        "key": "self:netflixgc"
+        "key": "self:netflixgc",
+        "mode": "html",
+        "search": {
+          "url": "/vodsearch/-------------.html?wd=@keyword",
+          "list": ".public-list-box",
+          "source": "a.public-list-exp@href",
+          "name": "a.public-list-exp@title",
+          "cover": "img@data-src"
+        },
+        "home": {
+          "list": ".public-list-box",
+          "source": "a.public-list-exp@href",
+          "name": "a.public-list-exp@title",
+          "cover": "img@data-src"
+        },
+        "detail": {
+          "url": "@source",
+          "title": ".slide-info-title@text",
+          "roadWrap": ".anthology-list-box",
+          "roadTabs": ".anthology-tab a.swiper-slide@text",
+          "episodes": "a[href*=\"/vodplay/\"]",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {}
       },
       "selfBuilt": true,
       "searchable": 1

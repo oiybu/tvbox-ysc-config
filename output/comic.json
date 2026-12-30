@@ -1,6 +1,6 @@
 {
   "name": "comic",
-  "generated": "2026-12-30T02:48:58Z",
+  "generated": "2026-12-30T05:22:35Z",
   "count": 7,
   "warningText": "本仓库仅用于学习、研究与技术交流，所有源地址均来自互联网公开信息，不存储、制作或传播任何音视频内容，不提供下载或破解服务；相关内容版权归原网站及权利人所有。使用者应遵守当地法律法规，不得用于商业或违法用途，因使用本仓库产生的责任由使用者自行承担。如权利人认为内容侵犯权益，请通过仓库 Issues 联系，核实后及时移除。",
   "sources": [
@@ -315,12 +315,12 @@
           "name": "@css:h1@text"
         },
         "ruleToc": {
-          "chapterList": "@css:a[href*=\"read-\"]",
+          "chapterList": "@css:#ul_chapter2 a[href*=\"read-\"]",
           "chapterName": "@text",
           "chapterUrl": "@href"
         },
         "ruleContent": {
-          "content": "@css:img[src*=\"taozi.icu\"]@src"
+          "content": "@js:var h=String(result);\nvar urls=[];\n// direct picTree array\nvar dm=h.match(/var\\s+picTree\\s*=\\s*\\[([\\s\\S]*?)\\]\\s*;/);\nif(dm){var re=/https?:[^\"'\\s]+?\\.(?:jpg|jpeg|png|webp|gif)/gi;var mm;while((mm=re.exec(dm[1]))!==null){urls.push(mm[0].replace(/\\\\\\//g,'/'));}}\nif(!urls.length){\n  var start=h.indexOf('eval(function(p,a,c,k,e,d)');\n  if(start>=0){\n    var i=start+4,depth=0,q=null,esc=false,end=-1;\n    for(;i<h.length;i++){var ch=h[i];\n      if(q){if(esc){esc=false;}else if(ch==='\\\\'){esc=true;}else if(ch===q){q=null;}continue;}\n      if(ch==='\"'||ch===\"'\"){q=ch;continue;}\n      if(ch==='('){depth++;}\n      else if(ch===')'){depth--;if(depth===0){end=i;break;}}\n    }\n    if(end>start){eval(h.substring(start,end+1));if(typeof picTree!=='undefined'&&picTree&&picTree.length){urls=picTree.slice();}}\n  }\n}\nurls.join('\\n');"
         },
         "group": "漫画 书源"
       },
