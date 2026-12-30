@@ -5834,10 +5834,10 @@
         "mode": "html",
         "search": {
           "url": "/search?wd=@keyword",
-          "list": "a.module-poster-item",
-          "source": "@href",
-          "name": "@title",
-          "cover": ".module-item-pic img@data-original"
+          "list": "article.module-card-item",
+          "source": "a.module-card-item-poster@href",
+          "name": ".module-card-item-title a@text",
+          "cover": ".module-item-pic img@src"
         },
         "home": {
           "list": "a.module-poster-item",
@@ -5851,7 +5851,7 @@
           "cover": ".module-item-pic img@src",
           "intro": ".module-info-introduction-content@text",
           "roadWrap": ".module-play-list",
-          "roadTabs": ".module-tab-item span@text",
+          "roadTabs": ".module-tab-item button@text",
           "episodes": "a.module-play-list-link",
           "episodeUrl": "@href",
           "episodeName": "span@text|@text"
@@ -5900,14 +5900,43 @@
       "id": "self-miaocy",
       "kind": "video",
       "name": "喵次元",
-      "adapter": "websniff",
+      "adapter": "rule",
       "origin": "https://www.miaocy.cc",
       "enabled": true,
       "weight": 60,
-      "headers": {},
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
       "ext": {
         "key": "self:miaocy",
-        "group": "anime"
+        "mode": "html",
+        "tags": [
+          "anime"
+        ],
+        "search": {
+          "url": "/vod/search/?wd=@keyword",
+          "list": "a.video-card",
+          "source": "@href",
+          "name": "@title",
+          "cover": "img@src"
+        },
+        "home": {
+          "list": "a.video-card",
+          "source": "@href",
+          "name": "@title",
+          "cover": "img@src"
+        },
+        "detail": {
+          "url": "@source",
+          "title": "h1@text",
+          "intro": ".vod-desc@text",
+          "roadWrap": ".source-box",
+          "roadTabs": "#sourceRow a@text",
+          "episodes": ".ep-grid a",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {}
       }
     },
     {
@@ -5967,9 +5996,9 @@
         "mode": "html",
         "search": {
           "url": "/vodsearch/-------------.html?wd=@keyword",
-          "list": ".public-list-box",
-          "source": "a.public-list-exp@href",
-          "name": "a.public-list-exp@title",
+          "list": ".vod-detail.search-list",
+          "source": "a[href*=\"/voddetail/\"]@href",
+          "name": "h3.slide-info-title@text",
           "cover": "img@data-src"
         },
         "home": {
@@ -5996,7 +6025,7 @@
       "name": "大树漫画",
       "adapter": "rule",
       "origin": "https://www.dashumanhua.com",
-      "enabled": true,
+      "enabled": false,
       "weight": 60,
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
