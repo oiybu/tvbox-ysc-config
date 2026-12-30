@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T05:22:35Z",
+  "updated_at": "2026-12-30T07:28:02Z",
   "repo": "oiybu/tvbox-ysc-config",
   "category": "all",
   "total": 148,
   "video": 115,
   "novel": 26,
   "comic": 7,
-  "enabled": 125,
-  "disabled": 23,
-  "checked": 125,
+  "enabled": 124,
+  "disabled": 24,
+  "checked": 124,
   "healed": 0,
   "changes": [],
-  "stale": 15,
+  "stale": 18,
   "sites": [
     {
       "id": "self-media_mx5i2q5o7ba7ac",
@@ -365,6 +365,15 @@
       "stale": false
     },
     {
+      "id": "self-dashumanhua",
+      "name": "大树漫画",
+      "kind": "comic",
+      "adapter": "rule",
+      "url": "https://www.dashumanhua.com",
+      "status": "disabled-skip",
+      "stale": false
+    },
+    {
       "id": "self-media_mx729xhi71ty92",
       "name": "动漫窝",
       "kind": "video",
@@ -392,24 +401,6 @@
       "stale": false
     },
     {
-      "id": "self-media_mx7bm6n75clzjp",
-      "name": "66影院",
-      "kind": "video",
-      "adapter": "rule",
-      "url": "https://www.66dpw.vip",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-media_mx7euevg341i",
-      "name": "红叶影院",
-      "kind": "video",
-      "adapter": "rule",
-      "url": "https://www.hyyycn.cc",
-      "status": "ok",
-      "stale": false
-    },
-    {
       "id": "code-maccmsweb-taiee",
       "name": "太乙电影[模板页]",
       "kind": "video",
@@ -428,13 +419,13 @@
       "stale": false
     },
     {
-      "id": "self-media_mx7cqjmn3dc0ze",
-      "name": "大米星球",
+      "id": "self-media_mx7euevg341i",
+      "name": "红叶影院",
       "kind": "video",
       "adapter": "rule",
-      "url": "https://dm155.top",
-      "status": "fallback",
-      "stale": true
+      "url": "https://www.hyyycn.cc",
+      "status": "ok",
+      "stale": false
     },
     {
       "id": "self-media_mx737xmunjo009",
@@ -442,6 +433,24 @@
       "kind": "video",
       "adapter": "rule",
       "url": "https://wu5mo.com",
+      "status": "fallback",
+      "stale": true
+    },
+    {
+      "id": "self-media_mx7bm6n75clzjp",
+      "name": "66影院",
+      "kind": "video",
+      "adapter": "rule",
+      "url": "https://www.66dpw.vip",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-media_mx7cqjmn3dc0ze",
+      "name": "大米星球",
+      "kind": "video",
+      "adapter": "rule",
+      "url": "https://dm155.top",
       "status": "fallback",
       "stale": true
     },
@@ -464,11 +473,11 @@
       "stale": false
     },
     {
-      "id": "self-bs_65a475c7",
-      "name": "错层小说（优+++）",
-      "kind": "novel",
+      "id": "self-media_mx7oid17qzgzfq",
+      "name": "APP影院",
+      "kind": "video",
       "adapter": "rule",
-      "url": "https://m.cuoceng.org/",
+      "url": "https://www.appmovie.vip",
       "status": "ok",
       "stale": false
     },
@@ -482,6 +491,15 @@
       "stale": false
     },
     {
+      "id": "code-kyj1",
+      "name": "酷影聚",
+      "kind": "video",
+      "adapter": "kyj1",
+      "url": "https://kyj1.cc",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-media_mx7cqjmm9jnj6z",
       "name": "七色番",
       "kind": "video",
@@ -491,20 +509,11 @@
       "stale": false
     },
     {
-      "id": "code-maccms-ffzy",
-      "name": "非凡采集[V10]",
-      "kind": "video",
-      "adapter": "maccms",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-media_mx7oid17qzgzfq",
-      "name": "APP影院",
-      "kind": "video",
+      "id": "self-bs_2af94c41",
+      "name": "快眼看书（优++）",
+      "kind": "novel",
       "adapter": "rule",
-      "url": "https://www.appmovie.vip",
+      "url": "http://www.xbotaodz.info/",
       "status": "ok",
       "stale": false
     },
@@ -518,11 +527,20 @@
       "stale": false
     },
     {
-      "id": "code-kyj1",
-      "name": "酷影聚",
+      "id": "self-bs_3795fbb7",
+      "name": "领域书库（优++）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "http://www.lysxh.com",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "code-maccms-ffzy",
+      "name": "非凡采集[V10]",
       "kind": "video",
-      "adapter": "kyj1",
-      "url": "https://kyj1.cc",
+      "adapter": "maccms",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
       "status": "ok",
       "stale": false
     },
@@ -545,29 +563,11 @@
       "stale": false
     },
     {
-      "id": "self-bs_38912e70",
-      "name": "顶点小说（优++）",
+      "id": "self-bs_4257ffa7",
+      "name": "快眼看书（优+）",
       "kind": "novel",
       "adapter": "rule",
-      "url": "http://www.23uswx.la",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_3795fbb7",
-      "name": "领域书库（优++）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "http://www.lysxh.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_1ca8205a",
-      "name": "拷贝漫画（优+++）",
-      "kind": "comic",
-      "adapter": "rule",
-      "url": "https://www.kaobei.org/",
+      "url": "http://www.xbotaodz.info",
       "status": "ok",
       "stale": false
     },
@@ -581,29 +581,20 @@
       "stale": false
     },
     {
-      "id": "self-bs_2af94c41",
-      "name": "快眼看书（优++）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "http://www.xbotaodz.info/",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_4257ffa7",
-      "name": "快眼看书（优+）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "http://www.xbotaodz.info",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_4bdd292f",
-      "name": "爱轻写真（优+）",
+      "id": "self-bs_1ca8205a",
+      "name": "拷贝漫画（优+++）",
       "kind": "comic",
       "adapter": "rule",
-      "url": "https://www.635k.com/##@Mengteen",
+      "url": "https://www.kaobei.org/",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-bs_38912e70",
+      "name": "顶点小说（优++）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "http://www.23uswx.la",
       "status": "ok",
       "stale": false
     },
@@ -617,20 +608,20 @@
       "stale": false
     },
     {
-      "id": "self-bs_52196259",
-      "name": "品书斋子（优++）",
+      "id": "self-bs_65a475c7",
+      "name": "错层小说（优+++）",
       "kind": "novel",
       "adapter": "rule",
-      "url": "https://www.pinshuzhai.com",
+      "url": "https://m.cuoceng.org/",
       "status": "ok",
       "stale": false
     },
     {
-      "id": "self-bs_de22478",
-      "name": "武芊漫画（优+）",
+      "id": "self-bs_4bdd292f",
+      "name": "爱轻写真（优+）",
       "kind": "comic",
       "adapter": "rule",
-      "url": "https://comic.mkzcdn.com",
+      "url": "https://www.635k.com/##@Mengteen",
       "status": "ok",
       "stale": false
     },
@@ -644,11 +635,29 @@
       "stale": false
     },
     {
+      "id": "self-bs_abc471f",
+      "name": "疯读小说（优++）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "https://fiction.fengduxiaoshuo.com",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-bs_1366b3e1",
       "name": "名著阅读（优+++）",
       "kind": "comic",
       "adapter": "rule",
       "url": "https://api.520diandu.com/",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-bs_de22478",
+      "name": "武芊漫画（优+）",
+      "kind": "comic",
+      "adapter": "rule",
+      "url": "https://comic.mkzcdn.com",
       "status": "ok",
       "stale": false
     },
@@ -662,20 +671,11 @@
       "stale": false
     },
     {
-      "id": "self-bs_abc471f",
-      "name": "疯读小说（优++）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "https://fiction.fengduxiaoshuo.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_49203229",
-      "name": "酷我小说（优+）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "https://appi.kuwo.cn#",
+      "id": "self-media_mx7j42mf7kuh84",
+      "name": "青花瓷影视",
+      "kind": "video",
+      "adapter": "cj1",
+      "url": "https://m.cj1nym.com",
       "status": "ok",
       "stale": false
     },
@@ -689,6 +689,15 @@
       "stale": false
     },
     {
+      "id": "self-bs_9c17071",
+      "name": "企鹅阅读（优+）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "https://bookshelf.html5.qq.com",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-4165a820",
       "name": "火狐采集·订阅",
       "kind": "video",
@@ -698,38 +707,20 @@
       "stale": false
     },
     {
+      "id": "self-bs_49203229",
+      "name": "酷我小说（优+）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "https://appi.kuwo.cn#",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-d8ab8eea",
       "name": "艾旦 | 采集·订阅",
       "kind": "video",
       "adapter": "maccms",
       "url": "https://www.lovedan.net/api.php/provide/vod",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_a2de3b1",
-      "name": "梧桐中文（优+）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "https://www.wtzw.com/",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_6db5c5ba",
-      "name": "梧桐中文（优+）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "https://www.wtzw.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-media_mx7j42mf7kuh84",
-      "name": "青花瓷影视",
-      "kind": "video",
-      "adapter": "cj1",
-      "url": "https://m.cj1nym.com",
       "status": "ok",
       "stale": false
     },
@@ -752,11 +743,29 @@
       "stale": false
     },
     {
-      "id": "self-ee657982",
-      "name": "dduotv01",
-      "kind": "video",
-      "adapter": "websniff",
-      "url": "https://dduotv01.top",
+      "id": "self-bs_28ad5e9b",
+      "name": "文桑小说（优）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "http://www.wensang.net",
+      "status": "fallback",
+      "stale": true
+    },
+    {
+      "id": "self-bs_a2de3b1",
+      "name": "梧桐中文（优+）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "https://www.wtzw.com/",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-bs_6db5c5ba",
+      "name": "梧桐中文（优+）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "https://www.wtzw.com",
       "status": "ok",
       "stale": false
     },
@@ -770,29 +779,11 @@
       "stale": false
     },
     {
-      "id": "self-bs_28ad5e9b",
-      "name": "文桑小说（优）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "http://www.wensang.net",
-      "status": "fallback",
-      "stale": true
-    },
-    {
-      "id": "self-51ee67c1",
-      "name": "nfyingshi",
+      "id": "self-ee657982",
+      "name": "dduotv01",
       "kind": "video",
       "adapter": "websniff",
-      "url": "https://www.nfyingshi.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-fa82efa8",
-      "name": "嘀嗒影视",
-      "kind": "video",
-      "adapter": "websniff",
-      "url": "https://www.didahd.xyz",
+      "url": "https://dduotv01.top",
       "status": "ok",
       "stale": false
     },
@@ -806,6 +797,24 @@
       "stale": false
     },
     {
+      "id": "self-76461aea",
+      "name": "AEETE",
+      "kind": "video",
+      "adapter": "websniff",
+      "url": "https://www.aeete.com",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-51ee67c1",
+      "name": "nfyingshi",
+      "kind": "video",
+      "adapter": "websniff",
+      "url": "https://www.nfyingshi.com",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-078336f5",
       "name": "极速追剧",
       "kind": "video",
@@ -815,11 +824,11 @@
       "stale": false
     },
     {
-      "id": "self-76461aea",
-      "name": "AEETE",
+      "id": "self-fa82efa8",
+      "name": "嘀嗒影视",
       "kind": "video",
       "adapter": "websniff",
-      "url": "https://www.aeete.com",
+      "url": "https://www.didahd.xyz",
       "status": "ok",
       "stale": false
     },
@@ -842,13 +851,13 @@
       "stale": false
     },
     {
-      "id": "self-bs_5a8cf02a",
-      "name": "包子漫画（优+++）",
-      "kind": "comic",
-      "adapter": "rule",
-      "url": "https://cn.bzmanga.com",
-      "status": "fallback",
-      "stale": true
+      "id": "self-4a607fea",
+      "name": "南瓜影视",
+      "kind": "video",
+      "adapter": "websniff",
+      "url": "https://nangua.tv",
+      "status": "ok",
+      "stale": false
     },
     {
       "id": "self-dce033a9",
@@ -878,13 +887,13 @@
       "stale": false
     },
     {
-      "id": "self-bs_9c17071",
-      "name": "企鹅阅读（优+）",
-      "kind": "novel",
+      "id": "self-bs_5a8cf02a",
+      "name": "包子漫画（优+++）",
+      "kind": "comic",
       "adapter": "rule",
-      "url": "https://bookshelf.html5.qq.com",
-      "status": "ok",
-      "stale": false
+      "url": "https://cn.bzmanga.com",
+      "status": "fallback",
+      "stale": true
     },
     {
       "id": "self-AGE",
@@ -892,24 +901,6 @@
       "kind": "video",
       "adapter": "kazumi",
       "url": "https://www.agedm.io",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-4a607fea",
-      "name": "南瓜影视",
-      "kind": "video",
-      "adapter": "websniff",
-      "url": "https://nangua.tv",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-dalvdm",
-      "name": "dalvdm",
-      "kind": "video",
-      "adapter": "kazumi",
-      "url": "http://www.sbdl.cc",
       "status": "ok",
       "stale": false
     },
@@ -930,6 +921,24 @@
       "url": "https://www.kxyy1.cc",
       "status": "fallback",
       "stale": true
+    },
+    {
+      "id": "self-dalvdm",
+      "name": "dalvdm",
+      "kind": "video",
+      "adapter": "kazumi",
+      "url": "http://www.sbdl.cc",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-0d3873dc",
+      "name": "蛋蛋魔法",
+      "kind": "video",
+      "adapter": "websniff",
+      "url": "https://ddmf.net",
+      "status": "ok",
+      "stale": false
     },
     {
       "id": "self-a4504142",
@@ -959,29 +968,11 @@
       "stale": false
     },
     {
-      "id": "self-0d3873dc",
-      "name": "蛋蛋魔法",
-      "kind": "video",
-      "adapter": "websniff",
-      "url": "https://ddmf.net",
-      "status": "ok",
-      "stale": false
-    },
-    {
       "id": "self-huazidm",
       "name": "huazidm",
       "kind": "video",
       "adapter": "kazumi",
       "url": "https://www.huazidm.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-7sefun",
-      "name": "7sefun",
-      "kind": "video",
-      "adapter": "kazumi",
-      "url": "https://www.7sefun.top",
       "status": "ok",
       "stale": false
     },
@@ -995,11 +986,11 @@
       "stale": false
     },
     {
-      "id": "self-LMM",
-      "name": "LMM",
+      "id": "self-7sefun",
+      "name": "7sefun",
       "kind": "video",
       "adapter": "kazumi",
-      "url": "https://www.lmm21.com",
+      "url": "https://www.7sefun.top",
       "status": "ok",
       "stale": false
     },
@@ -1022,6 +1013,24 @@
       "stale": false
     },
     {
+      "id": "self-bs_52196259",
+      "name": "品书斋子（优++）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "https://www.pinshuzhai.com",
+      "status": "fallback",
+      "stale": true
+    },
+    {
+      "id": "self-LMM",
+      "name": "LMM",
+      "kind": "video",
+      "adapter": "kazumi",
+      "url": "https://www.lmm21.com",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-dida-yingshi",
       "name": "嘀嗒影视",
       "kind": "video",
@@ -1031,20 +1040,29 @@
       "stale": false
     },
     {
-      "id": "self-2k-dongman",
-      "name": "2k动漫",
-      "kind": "video",
-      "adapter": "animeko",
-      "url": "https://www.mutefun.tv",
-      "status": "ok",
-      "stale": false
-    },
-    {
       "id": "self-haixing-dongman",
       "name": "海星动漫",
       "kind": "video",
       "adapter": "animeko",
       "url": "https://www.haixingdmx.com",
+      "status": "fallback",
+      "stale": true
+    },
+    {
+      "id": "self-lumanman",
+      "name": "路漫漫",
+      "kind": "video",
+      "adapter": "animeko",
+      "url": "https://www.lmm21.com",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-dilidili",
+      "name": "嘀哩嘀哩",
+      "kind": "video",
+      "adapter": "animeko",
+      "url": "https://dilidili.io",
       "status": "ok",
       "stale": false
     },
@@ -1067,11 +1085,11 @@
       "stale": false
     },
     {
-      "id": "self-dilidili",
-      "name": "嘀哩嘀哩",
+      "id": "self-moonci",
+      "name": "moonci",
       "kind": "video",
-      "adapter": "animeko",
-      "url": "https://dilidili.io",
+      "adapter": "kazumi",
+      "url": "https://www.moonci.com",
       "status": "ok",
       "stale": false
     },
@@ -1085,6 +1103,15 @@
       "stale": false
     },
     {
+      "id": "self-fanqie-dongman",
+      "name": "番茄动漫",
+      "kind": "video",
+      "adapter": "animeko",
+      "url": "https://www.fqdm.cc",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-dd86e357",
       "name": "虎牙采集·订阅",
       "kind": "video",
@@ -1094,20 +1121,11 @@
       "stale": false
     },
     {
-      "id": "self-lumanman",
-      "name": "路漫漫",
+      "id": "self-2k-dongman",
+      "name": "2k动漫",
       "kind": "video",
       "adapter": "animeko",
-      "url": "https://www.lmm21.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-fanqie-dongman",
-      "name": "番茄动漫",
-      "kind": "video",
-      "adapter": "animeko",
-      "url": "https://www.fqdm.cc",
+      "url": "https://www.mutefun.tv",
       "status": "ok",
       "stale": false
     },
@@ -1121,20 +1139,20 @@
       "stale": false
     },
     {
-      "id": "self-moonci",
-      "name": "moonci",
-      "kind": "video",
-      "adapter": "kazumi",
-      "url": "https://www.moonci.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
       "id": "self-f1007ee3",
       "name": "红牛资源(切)·订阅",
       "kind": "video",
       "adapter": "maccms",
       "url": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-rebo-zhijia",
+      "name": "热播之家",
+      "kind": "video",
+      "adapter": "animeko",
+      "url": "https://www.rebozj.cc",
       "status": "ok",
       "stale": false
     },
@@ -1148,11 +1166,11 @@
       "stale": false
     },
     {
-      "id": "self-xifan-dongman-next",
-      "name": "稀饭动漫 Next",
+      "id": "self-zakoway",
+      "name": "zakoway",
       "kind": "video",
-      "adapter": "animeko",
-      "url": "https://api.xifanacg.com",
+      "adapter": "kazumi",
+      "url": "https://zakoway.com",
       "status": "ok",
       "stale": false
     },
@@ -1166,20 +1184,20 @@
       "stale": false
     },
     {
-      "id": "self-zakoway",
-      "name": "zakoway",
-      "kind": "video",
-      "adapter": "kazumi",
-      "url": "https://zakoway.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
       "id": "self-senzhiwu-dongman",
       "name": "森之屋动漫",
       "kind": "video",
       "adapter": "animeko",
       "url": "https://senfun.in",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-xifan-dongman-next",
+      "name": "稀饭动漫 Next",
+      "kind": "video",
+      "adapter": "animeko",
+      "url": "https://api.xifanacg.com",
       "status": "ok",
       "stale": false
     },
@@ -1202,47 +1220,11 @@
       "stale": false
     },
     {
-      "id": "self-bs_547338ae",
-      "name": "阅读库子（优+）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "http://www.yeudusk.com",
-      "status": "fallback",
-      "stale": true
-    },
-    {
-      "id": "self-9de9de8c",
-      "name": "聚玩盒子4K·订阅",
-      "kind": "video",
-      "adapter": "tvbox_js",
-      "url": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-bs_2ba95e66",
-      "name": "蚂蚁阅读（优+）",
-      "kind": "novel",
-      "adapter": "rule",
-      "url": "http://www.mayitxt.info",
-      "status": "fallback",
-      "stale": true
-    },
-    {
-      "id": "self-36b644e3",
-      "name": "88看球·订阅",
-      "kind": "video",
-      "adapter": "tvbox_js",
-      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/lib/drpy2.min.js",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "code-maccms-zuid",
-      "name": "最大资源[V10]",
+      "id": "self-2be815cd",
+      "name": "360资源┃刺桐·订阅",
       "kind": "video",
       "adapter": "maccms",
-      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "url": "https://360zy.com/api.php/provide/vod",
       "status": "ok",
       "stale": false
     },
@@ -1256,47 +1238,47 @@
       "stale": false
     },
     {
+      "id": "code-maccms-zuid",
+      "name": "最大资源[V10]",
+      "kind": "video",
+      "adapter": "maccms",
+      "url": "https://api.zuidapi.com/api.php/provide/vod",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-bs_2ba95e66",
+      "name": "蚂蚁阅读（优+）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "http://www.mayitxt.info",
+      "status": "fallback",
+      "stale": true
+    },
+    {
+      "id": "self-9de9de8c",
+      "name": "聚玩盒子4K·订阅",
+      "kind": "video",
+      "adapter": "tvbox_js",
+      "url": "https://jihulab.com/yydfys/yydf/-/raw/main/yydf/lib/drpy2.min.js",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-36b644e3",
+      "name": "88看球·订阅",
+      "kind": "video",
+      "adapter": "tvbox_js",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/lib/drpy2.min.js",
+      "status": "ok",
+      "stale": false
+    },
+    {
       "id": "self-9a822547",
       "name": "58┃动漫·订阅",
       "kind": "video",
       "adapter": "tvbox_js",
       "url": "https://www.yingm.cc/dm/js/drpy2.min.js",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "code-nangua",
-      "name": "南瓜动漫",
-      "kind": "video",
-      "adapter": "nangua",
-      "url": "https://www.nanguadm.top",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-dongman-gongheguo",
-      "name": "动漫共和国",
-      "kind": "video",
-      "adapter": "animeko",
-      "url": "https://www.dmghg1.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-kanxihe",
-      "name": "看戏盒",
-      "kind": "video",
-      "adapter": "rule",
-      "url": "https://www.kanxihe.com",
-      "status": "ok",
-      "stale": false
-    },
-    {
-      "id": "self-rebo-zhijia",
-      "name": "热播之家",
-      "kind": "video",
-      "adapter": "animeko",
-      "url": "https://www.rebozj.cc",
       "status": "ok",
       "stale": false
     },
@@ -1310,10 +1292,28 @@
       "stale": false
     },
     {
+      "id": "code-nangua",
+      "name": "南瓜动漫",
+      "kind": "video",
+      "adapter": "nangua",
+      "url": "https://www.nanguadm.top",
+      "status": "ok",
+      "stale": false
+    },
+    {
+      "id": "self-bs_547338ae",
+      "name": "阅读库子（优+）",
+      "kind": "novel",
+      "adapter": "rule",
+      "url": "http://www.yeudusk.com",
+      "status": "fallback",
+      "stale": true
+    },
+    {
       "id": "self-miaocy",
       "name": "喵次元",
       "kind": "video",
-      "adapter": "websniff",
+      "adapter": "rule",
       "url": "https://www.miaocy.cc",
       "status": "fallback",
       "stale": true
@@ -1337,11 +1337,11 @@
       "stale": false
     },
     {
-      "id": "self-dashumanhua",
-      "name": "大树漫画",
-      "kind": "comic",
+      "id": "self-kanxihe",
+      "name": "看戏盒",
+      "kind": "video",
       "adapter": "rule",
-      "url": "https://www.dashumanhua.com",
+      "url": "https://www.kanxihe.com",
       "status": "ok",
       "stale": false
     },
@@ -1364,13 +1364,13 @@
       "stale": false
     },
     {
-      "id": "self-2be815cd",
-      "name": "360资源┃刺桐·订阅",
+      "id": "self-dongman-gongheguo",
+      "name": "动漫共和国",
       "kind": "video",
-      "adapter": "maccms",
-      "url": "https://360zy.com/api.php/provide/vod",
-      "status": "ok",
-      "stale": false
+      "adapter": "animeko",
+      "url": "https://www.dmghg1.com",
+      "status": "fallback",
+      "stale": true
     },
     {
       "id": "self-bs_5f4bf8ca",
