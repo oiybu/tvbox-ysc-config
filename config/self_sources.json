@@ -5837,13 +5837,13 @@
           "list": "a.module-poster-item",
           "source": "@href",
           "name": "@title",
-          "cover": ".module-item-pic img@src"
+          "cover": ".module-item-pic img@data-original"
         },
         "home": {
           "list": "a.module-poster-item",
           "source": "@href",
           "name": "@title",
-          "cover": ".module-item-pic img@src"
+          "cover": ".module-item-pic img@data-original"
         },
         "detail": {
           "url": "@source",
@@ -5856,7 +5856,8 @@
           "episodeUrl": "@href",
           "episodeName": "span@text|@text"
         },
-        "play": {}
+        "play": {},
+        "render": true
       }
     },
     {
@@ -5880,13 +5881,15 @@
           "url": "/search?kw=@keyword",
           "list": "a.video",
           "source": "@href",
-          "name": "img@alt|@text",
+          "name": ".title p@text",
           "cover": ".img-box@data"
         },
         "detail": {
           "url": "@source",
           "title": "h1@text",
-          "episodes": "a[href^=\"/player/\"]",
+          "roadWrap": "div[data-episode-line]",
+          "roadName": "h3@text",
+          "episodes": "li.episode a",
           "episodeUrl": "@href",
           "episodeName": "@text"
         },
@@ -5897,43 +5900,94 @@
       "id": "self-miaocy",
       "kind": "video",
       "name": "喵次元",
-      "adapter": "maccms",
+      "adapter": "websniff",
       "origin": "https://www.miaocy.cc",
       "enabled": true,
       "weight": 60,
       "headers": {},
       "ext": {
         "key": "self:miaocy",
-        "api": "https://www.miaocy.cc/api.php/provide/vod/",
-        "tags": [
-          "anime"
-        ]
+        "group": "anime"
       }
     },
     {
       "id": "self-znyp",
       "kind": "video",
       "name": "宅男片库",
-      "adapter": "maccmsps",
+      "adapter": "rule",
       "origin": "https://znyp.top",
       "enabled": true,
       "weight": 65,
-      "headers": {},
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
       "ext": {
-        "key": "self:znyp"
+        "key": "self:znyp",
+        "mode": "html",
+        "render": true,
+        "search": {
+          "url": "/vodsearch/-------------.html?wd=@keyword",
+          "list": "a.ranking-film-card",
+          "source": "@href",
+          "name": "img@alt",
+          "cover": "img@src"
+        },
+        "home": {
+          "list": "a.ranking-film-card",
+          "source": "@href",
+          "name": "img@alt",
+          "cover": "img@src"
+        },
+        "detail": {
+          "url": "@source",
+          "title": "h1@text",
+          "roadTabs": "#psSourceTabs a@text",
+          "episodes": "#psEpList a",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {
+          "iframe": "#psParseFrame"
+        }
       }
     },
     {
       "id": "self-netflixgc",
       "kind": "video",
       "name": "奈飞工厂",
-      "adapter": "maccmsps",
+      "adapter": "rule",
       "origin": "https://www.netflixgc.com",
       "enabled": true,
       "weight": 70,
-      "headers": {},
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+      },
       "ext": {
-        "key": "self:netflixgc"
+        "key": "self:netflixgc",
+        "mode": "html",
+        "search": {
+          "url": "/vodsearch/-------------.html?wd=@keyword",
+          "list": ".public-list-box",
+          "source": "a.public-list-exp@href",
+          "name": "a.public-list-exp@title",
+          "cover": "img@data-src"
+        },
+        "home": {
+          "list": ".public-list-box",
+          "source": "a.public-list-exp@href",
+          "name": "a.public-list-exp@title",
+          "cover": "img@data-src"
+        },
+        "detail": {
+          "url": "@source",
+          "title": ".slide-info-title@text",
+          "roadWrap": ".anthology-list-box",
+          "roadTabs": ".anthology-tab a.swiper-slide@text",
+          "episodes": "a[href*=\"/vodplay/\"]",
+          "episodeUrl": "@href",
+          "episodeName": "@text"
+        },
+        "play": {}
       }
     },
     {
@@ -5960,12 +6014,12 @@
           "name": "@css:h1@text"
         },
         "ruleToc": {
-          "chapterList": "@css:a[href*=\"read-\"]",
+          "chapterList": "@css:#ul_chapter2 a[href*=\"read-\"]",
           "chapterName": "@text",
           "chapterUrl": "@href"
         },
         "ruleContent": {
-          "content": "@css:img[src*=\"taozi.icu\"]@src"
+          "content": "@js:var h=String(result);\nvar urls=[];\n// direct picTree array\nvar dm=h.match(/var\\s+picTree\\s*=\\s*\\[([\\s\\S]*?)\\]\\s*;/);\nif(dm){var re=/https?:[^\"'\\s]+?\\.(?:jpg|jpeg|png|webp|gif)/gi;var mm;while((mm=re.exec(dm[1]))!==null){urls.push(mm[0].replace(/\\\\\\//g,'/'));}}\nif(!urls.length){\n  var start=h.indexOf('eval(function(p,a,c,k,e,d)');\n  if(start>=0){\n    var i=start+4,depth=0,q=null,esc=false,end=-1;\n    for(;i<h.length;i++){var ch=h[i];\n      if(q){if(esc){esc=false;}else if(ch==='\\\\'){esc=true;}else if(ch===q){q=null;}continue;}\n      if(ch==='\"'||ch===\"'\"){q=ch;continue;}\n      if(ch==='('){depth++;}\n      else if(ch===')'){depth--;if(depth===0){end=i;break;}}\n    }\n    if(end>start){eval(h.substring(start,end+1));if(typeof picTree!=='undefined'&&picTree&&picTree.length){urls=picTree.slice();}}\n  }\n}\nurls.join('\\n');"
         },
         "group": "漫画 书源"
       }
